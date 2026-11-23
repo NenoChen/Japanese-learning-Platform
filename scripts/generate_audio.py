@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate real MP3 files from the site's lesson JSON with gTTS (requires internet).
+"""Generate natural Japanese neural MP3 files from the site's lesson JSON (requires internet).
 
 Run: pip install -r scripts/audio-requirements.txt && python scripts/generate_audio.py
 All audio comes from the exact same structured lesson JSON, not a re-authored script.
@@ -10,7 +10,14 @@ import re
 from html import unescape
 from pathlib import Path
 from xml.etree import ElementTree as ET
-from gtts import gTTS
+import asyncio
+import edge_tts
+
+VOICE = "ja-JP-NanamiNeural"
+VOICE_VERSION = "neural-nanami-v1"
+
+async def synthesize(text, path):
+    await edge_tts.Communicate(text, VOICE, rate="+0%", pitch="+0Hz").save(str(path))
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'audio'
@@ -40,11 +47,11 @@ def texts():
 mapping = {}
 failed = []
 for i, text in enumerate(dict.fromkeys(t.strip() for t in texts() if t and t.strip()), 1):
-    key = hashlib.sha256(text.encode('utf-8')).hexdigest()[:24]
+    key = hashlib.sha256((VOICE_VERSION + ':' + text).encode('utf-8')).hexdigest()[:24]
     path = OUT / (key + '.mp3')
     if not path.exists() or path.stat().st_size < 100:
         try:
-            gTTS(text=text, lang='ja', slow=False).save(str(path))
+            asyncio.run(synthesize(text, path))
         except Exception as exc:
             failed.append((text[:40], str(exc)))
             continue

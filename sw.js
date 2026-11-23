@@ -1,4 +1,4 @@
-const CACHE='hibi-japanese-v3-mp3';
+const CACHE='hibi-japanese-v5-neural-audio';
 const CORE=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./data/lessons.json','./audio/index.json','./icons/icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(Promise.all([caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('hibi-japanese-')&&k!==CACHE).map(k=>caches.delete(k)))),self.clients.claim()])));
