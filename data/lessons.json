@@ -6325,6 +6325,4136 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "day": 18,
+      "title": "助詞與時間、場所",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "朝の勉強",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>、<ruby>家<rt>いえ</rt></ruby>でパンを<ruby>食<rt>た</rt></ruby>べます。それから<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+              "zh": "我早上在家吃麵包，然後讀書。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "駅への道",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>駅<rt>えき</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>でコーヒーを<ruby>買<rt>か</rt></ruby>います。",
+              "zh": "和朋友去車站，在車站前買咖啡。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "冬の町",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>いです。<ruby>町<rt>まち</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で<ruby>温<rt>あたた</rt></ruby>かいお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+              "zh": "今天很冷，在街上的店裡喝熱茶。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "大学の昼",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の<ruby>食堂<rt>しょくどう</rt></ruby>で<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。そのあと、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+              "zh": "在東京大學的餐廳吃午餐，之後去圖書館。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "研究室の机",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>先生<rt>せんせい</rt></ruby>と<ruby>話<rt>はな</rt></ruby>します。<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にノートがあります。",
+              "zh": "在研究室與老師說話，桌上有筆記本。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "朝",
+          "reading": "あさ",
+          "pos": "名",
+          "meaning": "早上"
+        },
+        {
+          "id": "w2",
+          "jp": "家",
+          "reading": "いえ",
+          "pos": "名",
+          "meaning": "家"
+        },
+        {
+          "id": "w3",
+          "jp": "食べる",
+          "reading": "たべる",
+          "pos": "動",
+          "meaning": "吃"
+        },
+        {
+          "id": "w4",
+          "jp": "読む",
+          "reading": "よむ",
+          "pos": "動",
+          "meaning": "讀"
+        },
+        {
+          "id": "w5",
+          "jp": "友達",
+          "reading": "ともだち",
+          "pos": "名",
+          "meaning": "朋友"
+        },
+        {
+          "id": "w6",
+          "jp": "駅",
+          "reading": "えき",
+          "pos": "名",
+          "meaning": "車站"
+        },
+        {
+          "id": "w7",
+          "jp": "前",
+          "reading": "まえ",
+          "pos": "名",
+          "meaning": "前面"
+        },
+        {
+          "id": "w8",
+          "jp": "買う",
+          "reading": "かう",
+          "pos": "動",
+          "meaning": "買"
+        },
+        {
+          "id": "w9",
+          "jp": "寒い",
+          "reading": "さむい",
+          "pos": "形",
+          "meaning": "冷"
+        },
+        {
+          "id": "w10",
+          "jp": "町",
+          "reading": "まち",
+          "pos": "名",
+          "meaning": "城鎮"
+        },
+        {
+          "id": "w11",
+          "jp": "店",
+          "reading": "みせ",
+          "pos": "名",
+          "meaning": "店"
+        },
+        {
+          "id": "w12",
+          "jp": "飲む",
+          "reading": "のむ",
+          "pos": "動",
+          "meaning": "喝"
+        },
+        {
+          "id": "w13",
+          "jp": "大学",
+          "reading": "だいがく",
+          "pos": "名",
+          "meaning": "大學"
+        },
+        {
+          "id": "w14",
+          "jp": "食堂",
+          "reading": "しょくどう",
+          "pos": "名",
+          "meaning": "餐廳"
+        },
+        {
+          "id": "w15",
+          "jp": "昼ご飯",
+          "reading": "ひるごはん",
+          "pos": "名",
+          "meaning": "午餐"
+        },
+        {
+          "id": "w16",
+          "jp": "図書館",
+          "reading": "としょかん",
+          "pos": "名",
+          "meaning": "圖書館"
+        },
+        {
+          "id": "w17",
+          "jp": "研究室",
+          "reading": "けんきゅうしつ",
+          "pos": "名",
+          "meaning": "研究室"
+        },
+        {
+          "id": "w18",
+          "jp": "先生",
+          "reading": "せんせい",
+          "pos": "名",
+          "meaning": "老師"
+        },
+        {
+          "id": "w19",
+          "jp": "話す",
+          "reading": "はなす",
+          "pos": "動",
+          "meaning": "說話"
+        },
+        {
+          "id": "w20",
+          "jp": "机",
+          "reading": "つくえ",
+          "pos": "名",
+          "meaning": "桌子"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "は",
+          "meaning": "提示主題。",
+          "example": ""
+        },
+        {
+          "pattern": "を",
+          "meaning": "標示動作對象。",
+          "example": ""
+        },
+        {
+          "pattern": "で",
+          "meaning": "標示動作發生場所。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：在哪裡吃麵包？",
+          "options": [
+            "讀書",
+            "家",
+            "朋友",
+            "咖啡"
+          ],
+          "answer": 1,
+          "explanation": "我早上在家吃麵包，然後讀書。"
+        },
+        {
+          "q": "文章 1：之後做什麼？",
+          "options": [
+            "咖啡",
+            "朋友",
+            "讀書",
+            "家"
+          ],
+          "answer": 2,
+          "explanation": "我早上在家吃麵包，然後讀書。"
+        },
+        {
+          "q": "文章 2：和誰去？",
+          "options": [
+            "咖啡",
+            "朋友",
+            "讀書",
+            "家"
+          ],
+          "answer": 1,
+          "explanation": "和朋友去車站，在車站前買咖啡。"
+        },
+        {
+          "q": "文章 2：買什麼？",
+          "options": [
+            "咖啡",
+            "朋友",
+            "讀書",
+            "家"
+          ],
+          "answer": 0,
+          "explanation": "和朋友去車站，在車站前買咖啡。"
+        },
+        {
+          "q": "文章 3：天氣如何？",
+          "options": [
+            "朋友",
+            "讀書",
+            "家",
+            "冷"
+          ],
+          "answer": 3,
+          "explanation": "今天很冷，在街上的店裡喝熱茶。"
+        },
+        {
+          "q": "文章 3：喝什麼？",
+          "options": [
+            "家",
+            "讀書",
+            "朋友",
+            "熱茶"
+          ],
+          "answer": 3,
+          "explanation": "今天很冷，在街上的店裡喝熱茶。"
+        },
+        {
+          "q": "文章 4：在哪吃飯？",
+          "options": [
+            "餐廳",
+            "家",
+            "讀書",
+            "朋友"
+          ],
+          "answer": 0,
+          "explanation": "在東京大學的餐廳吃午餐，之後去圖書館。"
+        },
+        {
+          "q": "文章 4：之後去哪？",
+          "options": [
+            "朋友",
+            "圖書館",
+            "家",
+            "讀書"
+          ],
+          "answer": 1,
+          "explanation": "在東京大學的餐廳吃午餐，之後去圖書館。"
+        },
+        {
+          "q": "文章 5：和誰說話？",
+          "options": [
+            "家",
+            "老師",
+            "朋友",
+            "讀書"
+          ],
+          "answer": 1,
+          "explanation": "在研究室與老師說話，桌上有筆記本。"
+        },
+        {
+          "q": "文章 5：桌上有什麼？",
+          "options": [
+            "朋友",
+            "筆記本",
+            "家",
+            "讀書"
+          ],
+          "answer": 1,
+          "explanation": "在研究室與老師說話，桌上有筆記本。"
+        },
+        {
+          "q": "「朝」的讀音是？",
+          "options": [
+            "としょかん",
+            "まち",
+            "あさ",
+            "しょくどう"
+          ],
+          "answer": 2,
+          "explanation": "朝（あさ）：早上"
+        },
+        {
+          "q": "「いえ」的中文意思是？",
+          "options": [
+            "城鎮",
+            "家",
+            "車站",
+            "早上"
+          ],
+          "answer": 1,
+          "explanation": "家（いえ）：家"
+        },
+        {
+          "q": "「友達」的讀音是？",
+          "options": [
+            "いえ",
+            "かう",
+            "しょくどう",
+            "ともだち"
+          ],
+          "answer": 3,
+          "explanation": "友達（ともだち）：朋友"
+        },
+        {
+          "q": "「えき」的中文意思是？",
+          "options": [
+            "車站",
+            "說話",
+            "午餐",
+            "家"
+          ],
+          "answer": 0,
+          "explanation": "駅（えき）：車站"
+        },
+        {
+          "q": "「寒い」的讀音是？",
+          "options": [
+            "よむ",
+            "たべる",
+            "さむい",
+            "せんせい"
+          ],
+          "answer": 2,
+          "explanation": "寒い（さむい）：冷"
+        },
+        {
+          "q": "「まち」的中文意思是？",
+          "options": [
+            "朋友",
+            "說話",
+            "店",
+            "城鎮"
+          ],
+          "answer": 3,
+          "explanation": "町（まち）：城鎮"
+        },
+        {
+          "q": "「大学」的讀音是？",
+          "options": [
+            "あさ",
+            "かう",
+            "だいがく",
+            "のむ"
+          ],
+          "answer": 2,
+          "explanation": "大学（だいがく）：大學"
+        },
+        {
+          "q": "「しょくどう」的中文意思是？",
+          "options": [
+            "圖書館",
+            "餐廳",
+            "吃",
+            "朋友"
+          ],
+          "answer": 1,
+          "explanation": "食堂（しょくどう）：餐廳"
+        },
+        {
+          "q": "「研究室」的讀音是？",
+          "options": [
+            "けんきゅうしつ",
+            "いえ",
+            "つくえ",
+            "だいがく"
+          ],
+          "answer": 0,
+          "explanation": "研究室（けんきゅうしつ）：研究室"
+        },
+        {
+          "q": "「せんせい」的中文意思是？",
+          "options": [
+            "早上",
+            "老師",
+            "吃",
+            "冷"
+          ],
+          "answer": 1,
+          "explanation": "先生（せんせい）：老師"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "朝",
+            "reading": "あさ",
+            "pos": "名",
+            "meaning": "早上"
+          },
+          {
+            "id": "w2",
+            "jp": "家",
+            "reading": "いえ",
+            "pos": "名",
+            "meaning": "家"
+          },
+          {
+            "id": "w3",
+            "jp": "食べる",
+            "reading": "たべる",
+            "pos": "動",
+            "meaning": "吃"
+          },
+          {
+            "id": "w4",
+            "jp": "読む",
+            "reading": "よむ",
+            "pos": "動",
+            "meaning": "讀"
+          },
+          {
+            "id": "w5",
+            "jp": "友達",
+            "reading": "ともだち",
+            "pos": "名",
+            "meaning": "朋友"
+          },
+          {
+            "id": "w6",
+            "jp": "駅",
+            "reading": "えき",
+            "pos": "名",
+            "meaning": "車站"
+          },
+          {
+            "id": "w7",
+            "jp": "前",
+            "reading": "まえ",
+            "pos": "名",
+            "meaning": "前面"
+          },
+          {
+            "id": "w8",
+            "jp": "買う",
+            "reading": "かう",
+            "pos": "動",
+            "meaning": "買"
+          },
+          {
+            "id": "w9",
+            "jp": "寒い",
+            "reading": "さむい",
+            "pos": "形",
+            "meaning": "冷"
+          },
+          {
+            "id": "w10",
+            "jp": "町",
+            "reading": "まち",
+            "pos": "名",
+            "meaning": "城鎮"
+          },
+          {
+            "id": "w11",
+            "jp": "店",
+            "reading": "みせ",
+            "pos": "名",
+            "meaning": "店"
+          },
+          {
+            "id": "w12",
+            "jp": "飲む",
+            "reading": "のむ",
+            "pos": "動",
+            "meaning": "喝"
+          },
+          {
+            "id": "w13",
+            "jp": "大学",
+            "reading": "だいがく",
+            "pos": "名",
+            "meaning": "大學"
+          },
+          {
+            "id": "w14",
+            "jp": "食堂",
+            "reading": "しょくどう",
+            "pos": "名",
+            "meaning": "餐廳"
+          },
+          {
+            "id": "w15",
+            "jp": "昼ご飯",
+            "reading": "ひるごはん",
+            "pos": "名",
+            "meaning": "午餐"
+          },
+          {
+            "id": "w16",
+            "jp": "図書館",
+            "reading": "としょかん",
+            "pos": "名",
+            "meaning": "圖書館"
+          },
+          {
+            "id": "w17",
+            "jp": "研究室",
+            "reading": "けんきゅうしつ",
+            "pos": "名",
+            "meaning": "研究室"
+          },
+          {
+            "id": "w18",
+            "jp": "先生",
+            "reading": "せんせい",
+            "pos": "名",
+            "meaning": "老師"
+          },
+          {
+            "id": "w19",
+            "jp": "話す",
+            "reading": "はなす",
+            "pos": "動",
+            "meaning": "說話"
+          },
+          {
+            "id": "w20",
+            "jp": "机",
+            "reading": "つくえ",
+            "pos": "名",
+            "meaning": "桌子"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "day": 19,
+      "title": "過去式、否定式、て形",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "昨日の朝",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きました。<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+              "zh": "昨天早起，吃了早餐後去學校。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "買い物",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "スーパーへ<ruby>行<rt>い</rt></ruby>きました。<ruby>野菜<rt>やさい</rt></ruby>と<ruby>肉<rt>にく</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。<ruby>魚<rt>さかな</rt></ruby>は<ruby>買<rt>か</rt></ruby>いませんでした。",
+              "zh": "去了超市，買了蔬菜和肉，沒有買魚。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "雨の日",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。<ruby>公園<rt>こうえん</rt></ruby>へは<ruby>行<rt>い</rt></ruby>きませんでした。<ruby>家<rt>いえ</rt></ruby>でテレビを<ruby>見<rt>み</rt></ruby>ました。",
+              "zh": "下雨了，沒有去公園，在家看了電視。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "大学の授業",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。<ruby>授業<rt>じゅぎょう</rt></ruby>のあと、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いました。",
+              "zh": "在大學上課，課後見了朋友。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "実験の記録",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>実験<rt>じっけん</rt></ruby>をしました。<ruby>結果<rt>けっか</rt></ruby>をノートに<ruby>書<rt>か</rt></ruby>いて、<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。",
+              "zh": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "昨日",
+          "reading": "きのう",
+          "pos": "名",
+          "meaning": "昨天"
+        },
+        {
+          "id": "w2",
+          "jp": "早く",
+          "reading": "はやく",
+          "pos": "副",
+          "meaning": "早"
+        },
+        {
+          "id": "w3",
+          "jp": "起きる",
+          "reading": "おきる",
+          "pos": "動",
+          "meaning": "起床"
+        },
+        {
+          "id": "w4",
+          "jp": "学校",
+          "reading": "がっこう",
+          "pos": "名",
+          "meaning": "學校"
+        },
+        {
+          "id": "w5",
+          "jp": "野菜",
+          "reading": "やさい",
+          "pos": "名",
+          "meaning": "蔬菜"
+        },
+        {
+          "id": "w6",
+          "jp": "肉",
+          "reading": "にく",
+          "pos": "名",
+          "meaning": "肉"
+        },
+        {
+          "id": "w7",
+          "jp": "魚",
+          "reading": "さかな",
+          "pos": "名",
+          "meaning": "魚"
+        },
+        {
+          "id": "w8",
+          "jp": "買う",
+          "reading": "かう",
+          "pos": "動",
+          "meaning": "買"
+        },
+        {
+          "id": "w9",
+          "jp": "雨",
+          "reading": "あめ",
+          "pos": "名",
+          "meaning": "雨"
+        },
+        {
+          "id": "w10",
+          "jp": "降る",
+          "reading": "ふる",
+          "pos": "動",
+          "meaning": "下雨"
+        },
+        {
+          "id": "w11",
+          "jp": "公園",
+          "reading": "こうえん",
+          "pos": "名",
+          "meaning": "公園"
+        },
+        {
+          "id": "w12",
+          "jp": "見る",
+          "reading": "みる",
+          "pos": "動",
+          "meaning": "看"
+        },
+        {
+          "id": "w13",
+          "jp": "大学",
+          "reading": "だいがく",
+          "pos": "名",
+          "meaning": "大學"
+        },
+        {
+          "id": "w14",
+          "jp": "授業",
+          "reading": "じゅぎょう",
+          "pos": "名",
+          "meaning": "課程"
+        },
+        {
+          "id": "w15",
+          "jp": "受ける",
+          "reading": "うける",
+          "pos": "動",
+          "meaning": "接受"
+        },
+        {
+          "id": "w16",
+          "jp": "会う",
+          "reading": "あう",
+          "pos": "動",
+          "meaning": "見面"
+        },
+        {
+          "id": "w17",
+          "jp": "実験",
+          "reading": "じっけん",
+          "pos": "名",
+          "meaning": "實驗"
+        },
+        {
+          "id": "w18",
+          "jp": "結果",
+          "reading": "けっか",
+          "pos": "名",
+          "meaning": "結果"
+        },
+        {
+          "id": "w19",
+          "jp": "書く",
+          "reading": "かく",
+          "pos": "動",
+          "meaning": "寫"
+        },
+        {
+          "id": "w20",
+          "jp": "撮る",
+          "reading": "とる",
+          "pos": "動",
+          "meaning": "拍攝"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "ました",
+          "meaning": "禮貌過去肯定。",
+          "example": ""
+        },
+        {
+          "pattern": "ませんでした",
+          "meaning": "禮貌過去否定。",
+          "example": ""
+        },
+        {
+          "pattern": "て形",
+          "meaning": "連接先後動作。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：何時起床？",
+          "options": [
+            "學校",
+            "很早",
+            "魚",
+            "蔬菜和肉"
+          ],
+          "answer": 1,
+          "explanation": "昨天早起，吃了早餐後去學校。"
+        },
+        {
+          "q": "文章 1：去了哪裡？",
+          "options": [
+            "很早",
+            "魚",
+            "學校",
+            "蔬菜和肉"
+          ],
+          "answer": 2,
+          "explanation": "昨天早起，吃了早餐後去學校。"
+        },
+        {
+          "q": "文章 2：買了什麼？",
+          "options": [
+            "很早",
+            "魚",
+            "蔬菜和肉",
+            "學校"
+          ],
+          "answer": 2,
+          "explanation": "去了超市，買了蔬菜和肉，沒有買魚。"
+        },
+        {
+          "q": "文章 2：沒買什麼？",
+          "options": [
+            "魚",
+            "蔬菜和肉",
+            "學校",
+            "很早"
+          ],
+          "answer": 0,
+          "explanation": "去了超市，買了蔬菜和肉，沒有買魚。"
+        },
+        {
+          "q": "文章 3：沒去哪裡？",
+          "options": [
+            "蔬菜和肉",
+            "很早",
+            "公園",
+            "學校"
+          ],
+          "answer": 2,
+          "explanation": "下雨了，沒有去公園，在家看了電視。"
+        },
+        {
+          "q": "文章 3：在家做什麼？",
+          "options": [
+            "學校",
+            "看電視",
+            "很早",
+            "蔬菜和肉"
+          ],
+          "answer": 1,
+          "explanation": "下雨了，沒有去公園，在家看了電視。"
+        },
+        {
+          "q": "文章 4：做了什麼？",
+          "options": [
+            "很早",
+            "上課",
+            "蔬菜和肉",
+            "學校"
+          ],
+          "answer": 1,
+          "explanation": "在大學上課，課後見了朋友。"
+        },
+        {
+          "q": "文章 4：見了誰？",
+          "options": [
+            "很早",
+            "朋友",
+            "學校",
+            "蔬菜和肉"
+          ],
+          "answer": 1,
+          "explanation": "在大學上課，課後見了朋友。"
+        },
+        {
+          "q": "文章 5：結果寫在哪？",
+          "options": [
+            "學校",
+            "很早",
+            "蔬菜和肉",
+            "筆記本"
+          ],
+          "answer": 3,
+          "explanation": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+        },
+        {
+          "q": "文章 5：還做了什麼？",
+          "options": [
+            "學校",
+            "很早",
+            "蔬菜和肉",
+            "拍照"
+          ],
+          "answer": 3,
+          "explanation": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+        },
+        {
+          "q": "「昨日」的讀音是？",
+          "options": [
+            "きのう",
+            "さかな",
+            "じゅぎょう",
+            "じっけん"
+          ],
+          "answer": 0,
+          "explanation": "昨日（きのう）：昨天"
+        },
+        {
+          "q": "「はやく」的中文意思是？",
+          "options": [
+            "早",
+            "實驗",
+            "下雨",
+            "魚"
+          ],
+          "answer": 0,
+          "explanation": "早く（はやく）：早"
+        },
+        {
+          "q": "「野菜」的讀音是？",
+          "options": [
+            "やさい",
+            "こうえん",
+            "がっこう",
+            "はやく"
+          ],
+          "answer": 0,
+          "explanation": "野菜（やさい）：蔬菜"
+        },
+        {
+          "q": "「にく」的中文意思是？",
+          "options": [
+            "公園",
+            "肉",
+            "接受",
+            "蔬菜"
+          ],
+          "answer": 1,
+          "explanation": "肉（にく）：肉"
+        },
+        {
+          "q": "「雨」的讀音是？",
+          "options": [
+            "あめ",
+            "とる",
+            "じっけん",
+            "かく"
+          ],
+          "answer": 0,
+          "explanation": "雨（あめ）：雨"
+        },
+        {
+          "q": "「ふる」的中文意思是？",
+          "options": [
+            "大學",
+            "公園",
+            "昨天",
+            "下雨"
+          ],
+          "answer": 3,
+          "explanation": "降る（ふる）：下雨"
+        },
+        {
+          "q": "「大学」的讀音是？",
+          "options": [
+            "だいがく",
+            "じっけん",
+            "がっこう",
+            "かう"
+          ],
+          "answer": 0,
+          "explanation": "大学（だいがく）：大學"
+        },
+        {
+          "q": "「じゅぎょう」的中文意思是？",
+          "options": [
+            "肉",
+            "課程",
+            "實驗",
+            "見面"
+          ],
+          "answer": 1,
+          "explanation": "授業（じゅぎょう）：課程"
+        },
+        {
+          "q": "「実験」的讀音是？",
+          "options": [
+            "みる",
+            "とる",
+            "じっけん",
+            "かく"
+          ],
+          "answer": 2,
+          "explanation": "実験（じっけん）：實驗"
+        },
+        {
+          "q": "「けっか」的中文意思是？",
+          "options": [
+            "雨",
+            "看",
+            "結果",
+            "肉"
+          ],
+          "answer": 2,
+          "explanation": "結果（けっか）：結果"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "昨日",
+            "reading": "きのう",
+            "pos": "名",
+            "meaning": "昨天"
+          },
+          {
+            "id": "w2",
+            "jp": "早く",
+            "reading": "はやく",
+            "pos": "副",
+            "meaning": "早"
+          },
+          {
+            "id": "w3",
+            "jp": "起きる",
+            "reading": "おきる",
+            "pos": "動",
+            "meaning": "起床"
+          },
+          {
+            "id": "w4",
+            "jp": "学校",
+            "reading": "がっこう",
+            "pos": "名",
+            "meaning": "學校"
+          },
+          {
+            "id": "w5",
+            "jp": "野菜",
+            "reading": "やさい",
+            "pos": "名",
+            "meaning": "蔬菜"
+          },
+          {
+            "id": "w6",
+            "jp": "肉",
+            "reading": "にく",
+            "pos": "名",
+            "meaning": "肉"
+          },
+          {
+            "id": "w7",
+            "jp": "魚",
+            "reading": "さかな",
+            "pos": "名",
+            "meaning": "魚"
+          },
+          {
+            "id": "w8",
+            "jp": "買う",
+            "reading": "かう",
+            "pos": "動",
+            "meaning": "買"
+          },
+          {
+            "id": "w9",
+            "jp": "雨",
+            "reading": "あめ",
+            "pos": "名",
+            "meaning": "雨"
+          },
+          {
+            "id": "w10",
+            "jp": "降る",
+            "reading": "ふる",
+            "pos": "動",
+            "meaning": "下雨"
+          },
+          {
+            "id": "w11",
+            "jp": "公園",
+            "reading": "こうえん",
+            "pos": "名",
+            "meaning": "公園"
+          },
+          {
+            "id": "w12",
+            "jp": "見る",
+            "reading": "みる",
+            "pos": "動",
+            "meaning": "看"
+          },
+          {
+            "id": "w13",
+            "jp": "大学",
+            "reading": "だいがく",
+            "pos": "名",
+            "meaning": "大學"
+          },
+          {
+            "id": "w14",
+            "jp": "授業",
+            "reading": "じゅぎょう",
+            "pos": "名",
+            "meaning": "課程"
+          },
+          {
+            "id": "w15",
+            "jp": "受ける",
+            "reading": "うける",
+            "pos": "動",
+            "meaning": "接受"
+          },
+          {
+            "id": "w16",
+            "jp": "会う",
+            "reading": "あう",
+            "pos": "動",
+            "meaning": "見面"
+          },
+          {
+            "id": "w17",
+            "jp": "実験",
+            "reading": "じっけん",
+            "pos": "名",
+            "meaning": "實驗"
+          },
+          {
+            "id": "w18",
+            "jp": "結果",
+            "reading": "けっか",
+            "pos": "名",
+            "meaning": "結果"
+          },
+          {
+            "id": "w19",
+            "jp": "書く",
+            "reading": "かく",
+            "pos": "動",
+            "meaning": "寫"
+          },
+          {
+            "id": "w20",
+            "jp": "撮る",
+            "reading": "とる",
+            "pos": "動",
+            "meaning": "拍攝"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "day": 20,
+      "title": "形容詞與比較",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "冬の服",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "この<ruby>服<rt>ふく</rt></ruby>は<ruby>暖<rt>あたた</rt></ruby>かいです。あの<ruby>服<rt>ふく</rt></ruby>より<ruby>安<rt>やす</rt></ruby>いです。<ruby>今日<rt>きょう</rt></ruby>はこれを<ruby>着<rt>き</rt></ruby>ます。",
+              "zh": "這件衣服很暖，比那件便宜，今天穿這件。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "喫茶店",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "この<ruby>喫茶店<rt>きっさてん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かです。コーヒーはおいしいです。<ruby>席<rt>せき</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>いです。",
+              "zh": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "冬の天気",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>北<rt>きた</rt></ruby>の<ruby>町<rt>まち</rt></ruby>は<ruby>南<rt>みなみ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>より<ruby>寒<rt>さむ</rt></ruby>いです。<ruby>雪<rt>ゆき</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いです。",
+              "zh": "北方城鎮比南方冷，雪也多。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "大学の図書館",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいです。<ruby>古<rt>ふる</rt></ruby>い<ruby>本<rt>ほん</rt></ruby>もあります。ここは<ruby>便利<rt>べんり</rt></ruby>です。",
+              "zh": "大學圖書館很大，也有舊書，這裡很方便。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "二つの試料",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "この<ruby>試料<rt>しりょう</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さいです。あの<ruby>試料<rt>しりょう</rt></ruby>は<ruby>厚<rt>あつ</rt></ruby>いです。<ruby>色<rt>いろ</rt></ruby>も<ruby>違<rt>ちが</rt></ruby>います。",
+              "zh": "這個樣品很小，那個樣品很厚，顏色也不同。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "服",
+          "reading": "ふく",
+          "pos": "名",
+          "meaning": "衣服"
+        },
+        {
+          "id": "w2",
+          "jp": "暖かい",
+          "reading": "あたたかい",
+          "pos": "形",
+          "meaning": "溫暖"
+        },
+        {
+          "id": "w3",
+          "jp": "安い",
+          "reading": "やすい",
+          "pos": "形",
+          "meaning": "便宜"
+        },
+        {
+          "id": "w4",
+          "jp": "着る",
+          "reading": "きる",
+          "pos": "動",
+          "meaning": "穿"
+        },
+        {
+          "id": "w5",
+          "jp": "喫茶店",
+          "reading": "きっさてん",
+          "pos": "名",
+          "meaning": "咖啡店"
+        },
+        {
+          "id": "w6",
+          "jp": "静か",
+          "reading": "しずか",
+          "pos": "形動",
+          "meaning": "安靜"
+        },
+        {
+          "id": "w7",
+          "jp": "席",
+          "reading": "せき",
+          "pos": "名",
+          "meaning": "座位"
+        },
+        {
+          "id": "w8",
+          "jp": "広い",
+          "reading": "ひろい",
+          "pos": "形",
+          "meaning": "寬敞"
+        },
+        {
+          "id": "w9",
+          "jp": "北",
+          "reading": "きた",
+          "pos": "名",
+          "meaning": "北"
+        },
+        {
+          "id": "w10",
+          "jp": "南",
+          "reading": "みなみ",
+          "pos": "名",
+          "meaning": "南"
+        },
+        {
+          "id": "w11",
+          "jp": "雪",
+          "reading": "ゆき",
+          "pos": "名",
+          "meaning": "雪"
+        },
+        {
+          "id": "w12",
+          "jp": "多い",
+          "reading": "おおい",
+          "pos": "形",
+          "meaning": "多"
+        },
+        {
+          "id": "w13",
+          "jp": "図書館",
+          "reading": "としょかん",
+          "pos": "名",
+          "meaning": "圖書館"
+        },
+        {
+          "id": "w14",
+          "jp": "大きい",
+          "reading": "おおきい",
+          "pos": "形",
+          "meaning": "大"
+        },
+        {
+          "id": "w15",
+          "jp": "古い",
+          "reading": "ふるい",
+          "pos": "形",
+          "meaning": "舊"
+        },
+        {
+          "id": "w16",
+          "jp": "便利",
+          "reading": "べんり",
+          "pos": "形動",
+          "meaning": "方便"
+        },
+        {
+          "id": "w17",
+          "jp": "試料",
+          "reading": "しりょう",
+          "pos": "名",
+          "meaning": "樣品"
+        },
+        {
+          "id": "w18",
+          "jp": "小さい",
+          "reading": "ちいさい",
+          "pos": "形",
+          "meaning": "小"
+        },
+        {
+          "id": "w19",
+          "jp": "厚い",
+          "reading": "あつい",
+          "pos": "形",
+          "meaning": "厚"
+        },
+        {
+          "id": "w20",
+          "jp": "違う",
+          "reading": "ちがう",
+          "pos": "動",
+          "meaning": "不同"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "い形容詞",
+          "meaning": "寒いです；否定為寒くないです。",
+          "example": ""
+        },
+        {
+          "pattern": "な形容詞",
+          "meaning": "静かな部屋；否定為静かではありません。",
+          "example": ""
+        },
+        {
+          "pattern": "より",
+          "meaning": "比較基準，AはBより～です。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：哪件較便宜？",
+          "options": [
+            "北方",
+            "是",
+            "這件",
+            "寬敞"
+          ],
+          "answer": 2,
+          "explanation": "這件衣服很暖，比那件便宜，今天穿這件。"
+        },
+        {
+          "q": "文章 1：今天穿哪件？",
+          "options": [
+            "這件",
+            "北方",
+            "是",
+            "寬敞"
+          ],
+          "answer": 0,
+          "explanation": "這件衣服很暖，比那件便宜，今天穿這件。"
+        },
+        {
+          "q": "文章 2：店裡安靜嗎？",
+          "options": [
+            "這件",
+            "北方",
+            "是",
+            "寬敞"
+          ],
+          "answer": 2,
+          "explanation": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+        },
+        {
+          "q": "文章 2：座位如何？",
+          "options": [
+            "北方",
+            "這件",
+            "寬敞",
+            "是"
+          ],
+          "answer": 2,
+          "explanation": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+        },
+        {
+          "q": "文章 3：哪裡較冷？",
+          "options": [
+            "北方",
+            "這件",
+            "是",
+            "寬敞"
+          ],
+          "answer": 0,
+          "explanation": "北方城鎮比南方冷，雪也多。"
+        },
+        {
+          "q": "文章 3：什麼較多？",
+          "options": [
+            "雪",
+            "這件",
+            "是",
+            "寬敞"
+          ],
+          "answer": 0,
+          "explanation": "北方城鎮比南方冷，雪也多。"
+        },
+        {
+          "q": "文章 4：圖書館大小？",
+          "options": [
+            "寬敞",
+            "大",
+            "是",
+            "這件"
+          ],
+          "answer": 1,
+          "explanation": "大學圖書館很大，也有舊書，這裡很方便。"
+        },
+        {
+          "q": "文章 4：有舊書嗎？",
+          "options": [
+            "寬敞",
+            "這件",
+            "有",
+            "是"
+          ],
+          "answer": 2,
+          "explanation": "大學圖書館很大，也有舊書，這裡很方便。"
+        },
+        {
+          "q": "文章 5：哪個小？",
+          "options": [
+            "寬敞",
+            "是",
+            "這件",
+            "這個"
+          ],
+          "answer": 3,
+          "explanation": "這個樣品很小，那個樣品很厚，顏色也不同。"
+        },
+        {
+          "q": "文章 5：什麼也不同？",
+          "options": [
+            "這件",
+            "是",
+            "顏色",
+            "寬敞"
+          ],
+          "answer": 2,
+          "explanation": "這個樣品很小，那個樣品很厚，顏色也不同。"
+        },
+        {
+          "q": "「服」的讀音是？",
+          "options": [
+            "べんり",
+            "おおい",
+            "ふく",
+            "おおきい"
+          ],
+          "answer": 2,
+          "explanation": "服（ふく）：衣服"
+        },
+        {
+          "q": "「あたたかい」的中文意思是？",
+          "options": [
+            "座位",
+            "方便",
+            "溫暖",
+            "圖書館"
+          ],
+          "answer": 2,
+          "explanation": "暖かい（あたたかい）：溫暖"
+        },
+        {
+          "q": "「喫茶店」的讀音是？",
+          "options": [
+            "きる",
+            "ちがう",
+            "きた",
+            "きっさてん"
+          ],
+          "answer": 3,
+          "explanation": "喫茶店（きっさてん）：咖啡店"
+        },
+        {
+          "q": "「しずか」的中文意思是？",
+          "options": [
+            "寬敞",
+            "安靜",
+            "咖啡店",
+            "南"
+          ],
+          "answer": 1,
+          "explanation": "静か（しずか）：安靜"
+        },
+        {
+          "q": "「北」的讀音是？",
+          "options": [
+            "せき",
+            "しりょう",
+            "きた",
+            "あつい"
+          ],
+          "answer": 2,
+          "explanation": "北（きた）：北"
+        },
+        {
+          "q": "「みなみ」的中文意思是？",
+          "options": [
+            "衣服",
+            "南",
+            "穿",
+            "雪"
+          ],
+          "answer": 1,
+          "explanation": "南（みなみ）：南"
+        },
+        {
+          "q": "「図書館」的讀音是？",
+          "options": [
+            "おおい",
+            "きっさてん",
+            "としょかん",
+            "きた"
+          ],
+          "answer": 2,
+          "explanation": "図書館（としょかん）：圖書館"
+        },
+        {
+          "q": "「おおきい」的中文意思是？",
+          "options": [
+            "大",
+            "座位",
+            "圖書館",
+            "舊"
+          ],
+          "answer": 0,
+          "explanation": "大きい（おおきい）：大"
+        },
+        {
+          "q": "「試料」的讀音是？",
+          "options": [
+            "ちいさい",
+            "やすい",
+            "ひろい",
+            "しりょう"
+          ],
+          "answer": 3,
+          "explanation": "試料（しりょう）：樣品"
+        },
+        {
+          "q": "「ちいさい」的中文意思是？",
+          "options": [
+            "穿",
+            "不同",
+            "衣服",
+            "小"
+          ],
+          "answer": 3,
+          "explanation": "小さい（ちいさい）：小"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "服",
+            "reading": "ふく",
+            "pos": "名",
+            "meaning": "衣服"
+          },
+          {
+            "id": "w2",
+            "jp": "暖かい",
+            "reading": "あたたかい",
+            "pos": "形",
+            "meaning": "溫暖"
+          },
+          {
+            "id": "w3",
+            "jp": "安い",
+            "reading": "やすい",
+            "pos": "形",
+            "meaning": "便宜"
+          },
+          {
+            "id": "w4",
+            "jp": "着る",
+            "reading": "きる",
+            "pos": "動",
+            "meaning": "穿"
+          },
+          {
+            "id": "w5",
+            "jp": "喫茶店",
+            "reading": "きっさてん",
+            "pos": "名",
+            "meaning": "咖啡店"
+          },
+          {
+            "id": "w6",
+            "jp": "静か",
+            "reading": "しずか",
+            "pos": "形動",
+            "meaning": "安靜"
+          },
+          {
+            "id": "w7",
+            "jp": "席",
+            "reading": "せき",
+            "pos": "名",
+            "meaning": "座位"
+          },
+          {
+            "id": "w8",
+            "jp": "広い",
+            "reading": "ひろい",
+            "pos": "形",
+            "meaning": "寬敞"
+          },
+          {
+            "id": "w9",
+            "jp": "北",
+            "reading": "きた",
+            "pos": "名",
+            "meaning": "北"
+          },
+          {
+            "id": "w10",
+            "jp": "南",
+            "reading": "みなみ",
+            "pos": "名",
+            "meaning": "南"
+          },
+          {
+            "id": "w11",
+            "jp": "雪",
+            "reading": "ゆき",
+            "pos": "名",
+            "meaning": "雪"
+          },
+          {
+            "id": "w12",
+            "jp": "多い",
+            "reading": "おおい",
+            "pos": "形",
+            "meaning": "多"
+          },
+          {
+            "id": "w13",
+            "jp": "図書館",
+            "reading": "としょかん",
+            "pos": "名",
+            "meaning": "圖書館"
+          },
+          {
+            "id": "w14",
+            "jp": "大きい",
+            "reading": "おおきい",
+            "pos": "形",
+            "meaning": "大"
+          },
+          {
+            "id": "w15",
+            "jp": "古い",
+            "reading": "ふるい",
+            "pos": "形",
+            "meaning": "舊"
+          },
+          {
+            "id": "w16",
+            "jp": "便利",
+            "reading": "べんり",
+            "pos": "形動",
+            "meaning": "方便"
+          },
+          {
+            "id": "w17",
+            "jp": "試料",
+            "reading": "しりょう",
+            "pos": "名",
+            "meaning": "樣品"
+          },
+          {
+            "id": "w18",
+            "jp": "小さい",
+            "reading": "ちいさい",
+            "pos": "形",
+            "meaning": "小"
+          },
+          {
+            "id": "w19",
+            "jp": "厚い",
+            "reading": "あつい",
+            "pos": "形",
+            "meaning": "厚"
+          },
+          {
+            "id": "w20",
+            "jp": "違う",
+            "reading": "ちがう",
+            "pos": "動",
+            "meaning": "不同"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "day": 21,
+      "title": "請求、許可與禁止",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "教室のお願い",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>先生<rt>せんせい</rt></ruby>は「<ruby>本<rt>ほん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いてください」と<ruby>言<rt>い</rt></ruby>います。<ruby>名前<rt>なまえ</rt></ruby>も<ruby>書<rt>か</rt></ruby>いてください。",
+              "zh": "老師說請打開書，也請寫名字。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "電車の中",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>電話<rt>でんわ</rt></ruby>をしてはいけません。<ruby>音楽<rt>おんがく</rt></ruby>はイヤホンで<ruby>聞<rt>き</rt></ruby>いてもいいです。",
+              "zh": "電車內不可打電話，可以用耳機聽音樂。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "公園の案内",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>公園<rt>こうえん</rt></ruby>では<ruby>花<rt>はな</rt></ruby>を<ruby>取<rt>と</rt></ruby>ってはいけません。<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいです。",
+              "zh": "公園不可摘花，可以拍照。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "図書館のルール",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>図書館<rt>としょかん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かにしてください。<ruby>水<rt>みず</rt></ruby>は<ruby>決<rt>き</rt></ruby>められた<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>飲<rt>の</rt></ruby>んでください。",
+              "zh": "圖書館請保持安靜，請在指定場所喝水。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "研究室の安全",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>実験<rt>じっけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手袋<rt>てぶくろ</rt></ruby>をしてください。<ruby>機械<rt>きかい</rt></ruby>に<ruby>勝手<rt>かって</rt></ruby>に<ruby>触<rt>さわ</rt></ruby>ってはいけません。",
+              "zh": "實驗前請戴手套，不可擅自碰機器。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "先生",
+          "reading": "せんせい",
+          "pos": "名",
+          "meaning": "老師"
+        },
+        {
+          "id": "w2",
+          "jp": "開く",
+          "reading": "ひらく",
+          "pos": "動",
+          "meaning": "打開"
+        },
+        {
+          "id": "w3",
+          "jp": "言う",
+          "reading": "いう",
+          "pos": "動",
+          "meaning": "說"
+        },
+        {
+          "id": "w4",
+          "jp": "名前",
+          "reading": "なまえ",
+          "pos": "名",
+          "meaning": "名字"
+        },
+        {
+          "id": "w5",
+          "jp": "電車",
+          "reading": "でんしゃ",
+          "pos": "名",
+          "meaning": "電車"
+        },
+        {
+          "id": "w6",
+          "jp": "電話",
+          "reading": "でんわ",
+          "pos": "名",
+          "meaning": "電話"
+        },
+        {
+          "id": "w7",
+          "jp": "音楽",
+          "reading": "おんがく",
+          "pos": "名",
+          "meaning": "音樂"
+        },
+        {
+          "id": "w8",
+          "jp": "聞く",
+          "reading": "きく",
+          "pos": "動",
+          "meaning": "聽"
+        },
+        {
+          "id": "w9",
+          "jp": "公園",
+          "reading": "こうえん",
+          "pos": "名",
+          "meaning": "公園"
+        },
+        {
+          "id": "w10",
+          "jp": "花",
+          "reading": "はな",
+          "pos": "名",
+          "meaning": "花"
+        },
+        {
+          "id": "w11",
+          "jp": "取る",
+          "reading": "とる",
+          "pos": "動",
+          "meaning": "拿取"
+        },
+        {
+          "id": "w12",
+          "jp": "撮る",
+          "reading": "とる",
+          "pos": "動",
+          "meaning": "拍攝"
+        },
+        {
+          "id": "w13",
+          "jp": "静か",
+          "reading": "しずか",
+          "pos": "形動",
+          "meaning": "安靜"
+        },
+        {
+          "id": "w14",
+          "jp": "水",
+          "reading": "みず",
+          "pos": "名",
+          "meaning": "水"
+        },
+        {
+          "id": "w15",
+          "jp": "場所",
+          "reading": "ばしょ",
+          "pos": "名",
+          "meaning": "場所"
+        },
+        {
+          "id": "w16",
+          "jp": "飲む",
+          "reading": "のむ",
+          "pos": "動",
+          "meaning": "喝"
+        },
+        {
+          "id": "w17",
+          "jp": "実験",
+          "reading": "じっけん",
+          "pos": "名",
+          "meaning": "實驗"
+        },
+        {
+          "id": "w18",
+          "jp": "手袋",
+          "reading": "てぶくろ",
+          "pos": "名",
+          "meaning": "手套"
+        },
+        {
+          "id": "w19",
+          "jp": "機械",
+          "reading": "きかい",
+          "pos": "名",
+          "meaning": "機器"
+        },
+        {
+          "id": "w20",
+          "jp": "触る",
+          "reading": "さわる",
+          "pos": "動",
+          "meaning": "觸碰"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "てください",
+          "meaning": "請做。",
+          "example": ""
+        },
+        {
+          "pattern": "てもいいです",
+          "meaning": "可以做。",
+          "example": ""
+        },
+        {
+          "pattern": "てはいけません",
+          "meaning": "不可以做。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：打開什麼？",
+          "options": [
+            "音樂",
+            "書",
+            "名字",
+            "打電話"
+          ],
+          "answer": 1,
+          "explanation": "老師說請打開書，也請寫名字。"
+        },
+        {
+          "q": "文章 1：寫什麼？",
+          "options": [
+            "書",
+            "打電話",
+            "音樂",
+            "名字"
+          ],
+          "answer": 3,
+          "explanation": "老師說請打開書，也請寫名字。"
+        },
+        {
+          "q": "文章 2：禁止什麼？",
+          "options": [
+            "音樂",
+            "名字",
+            "書",
+            "打電話"
+          ],
+          "answer": 3,
+          "explanation": "電車內不可打電話，可以用耳機聽音樂。"
+        },
+        {
+          "q": "文章 2：可以聽什麼？",
+          "options": [
+            "打電話",
+            "名字",
+            "音樂",
+            "書"
+          ],
+          "answer": 2,
+          "explanation": "電車內不可打電話，可以用耳機聽音樂。"
+        },
+        {
+          "q": "文章 3：不可做什麼？",
+          "options": [
+            "書",
+            "打電話",
+            "名字",
+            "摘花"
+          ],
+          "answer": 3,
+          "explanation": "公園不可摘花，可以拍照。"
+        },
+        {
+          "q": "文章 3：可以做什麼？",
+          "options": [
+            "書",
+            "拍照",
+            "打電話",
+            "名字"
+          ],
+          "answer": 1,
+          "explanation": "公園不可摘花，可以拍照。"
+        },
+        {
+          "q": "文章 4：要保持什麼？",
+          "options": [
+            "名字",
+            "書",
+            "打電話",
+            "安靜"
+          ],
+          "answer": 3,
+          "explanation": "圖書館請保持安靜，請在指定場所喝水。"
+        },
+        {
+          "q": "文章 4：在哪喝水？",
+          "options": [
+            "指定場所",
+            "名字",
+            "書",
+            "打電話"
+          ],
+          "answer": 0,
+          "explanation": "圖書館請保持安靜，請在指定場所喝水。"
+        },
+        {
+          "q": "文章 5：要戴什麼？",
+          "options": [
+            "打電話",
+            "名字",
+            "書",
+            "手套"
+          ],
+          "answer": 3,
+          "explanation": "實驗前請戴手套，不可擅自碰機器。"
+        },
+        {
+          "q": "文章 5：不可擅自碰什麼？",
+          "options": [
+            "名字",
+            "機器",
+            "書",
+            "打電話"
+          ],
+          "answer": 1,
+          "explanation": "實驗前請戴手套，不可擅自碰機器。"
+        },
+        {
+          "q": "「先生」的讀音是？",
+          "options": [
+            "きく",
+            "せんせい",
+            "ひらく",
+            "みず"
+          ],
+          "answer": 1,
+          "explanation": "先生（せんせい）：老師"
+        },
+        {
+          "q": "「ひらく」的中文意思是？",
+          "options": [
+            "公園",
+            "手套",
+            "安靜",
+            "打開"
+          ],
+          "answer": 3,
+          "explanation": "開く（ひらく）：打開"
+        },
+        {
+          "q": "「電車」的讀音是？",
+          "options": [
+            "はな",
+            "きかい",
+            "とる",
+            "でんしゃ"
+          ],
+          "answer": 3,
+          "explanation": "電車（でんしゃ）：電車"
+        },
+        {
+          "q": "「でんわ」的中文意思是？",
+          "options": [
+            "觸碰",
+            "聽",
+            "打開",
+            "電話"
+          ],
+          "answer": 3,
+          "explanation": "電話（でんわ）：電話"
+        },
+        {
+          "q": "「公園」的讀音是？",
+          "options": [
+            "せんせい",
+            "こうえん",
+            "おんがく",
+            "いう"
+          ],
+          "answer": 1,
+          "explanation": "公園（こうえん）：公園"
+        },
+        {
+          "q": "「はな」的中文意思是？",
+          "options": [
+            "花",
+            "拍攝",
+            "音樂",
+            "老師"
+          ],
+          "answer": 0,
+          "explanation": "花（はな）：花"
+        },
+        {
+          "q": "「静か」的讀音是？",
+          "options": [
+            "さわる",
+            "しずか",
+            "ひらく",
+            "とる"
+          ],
+          "answer": 1,
+          "explanation": "静か（しずか）：安靜"
+        },
+        {
+          "q": "「みず」的中文意思是？",
+          "options": [
+            "水",
+            "場所",
+            "安靜",
+            "觸碰"
+          ],
+          "answer": 0,
+          "explanation": "水（みず）：水"
+        },
+        {
+          "q": "「実験」的讀音是？",
+          "options": [
+            "とる",
+            "じっけん",
+            "なまえ",
+            "おんがく"
+          ],
+          "answer": 1,
+          "explanation": "実験（じっけん）：實驗"
+        },
+        {
+          "q": "「てぶくろ」的中文意思是？",
+          "options": [
+            "安靜",
+            "拿取",
+            "公園",
+            "手套"
+          ],
+          "answer": 3,
+          "explanation": "手袋（てぶくろ）：手套"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "先生",
+            "reading": "せんせい",
+            "pos": "名",
+            "meaning": "老師"
+          },
+          {
+            "id": "w2",
+            "jp": "開く",
+            "reading": "ひらく",
+            "pos": "動",
+            "meaning": "打開"
+          },
+          {
+            "id": "w3",
+            "jp": "言う",
+            "reading": "いう",
+            "pos": "動",
+            "meaning": "說"
+          },
+          {
+            "id": "w4",
+            "jp": "名前",
+            "reading": "なまえ",
+            "pos": "名",
+            "meaning": "名字"
+          },
+          {
+            "id": "w5",
+            "jp": "電車",
+            "reading": "でんしゃ",
+            "pos": "名",
+            "meaning": "電車"
+          },
+          {
+            "id": "w6",
+            "jp": "電話",
+            "reading": "でんわ",
+            "pos": "名",
+            "meaning": "電話"
+          },
+          {
+            "id": "w7",
+            "jp": "音楽",
+            "reading": "おんがく",
+            "pos": "名",
+            "meaning": "音樂"
+          },
+          {
+            "id": "w8",
+            "jp": "聞く",
+            "reading": "きく",
+            "pos": "動",
+            "meaning": "聽"
+          },
+          {
+            "id": "w9",
+            "jp": "公園",
+            "reading": "こうえん",
+            "pos": "名",
+            "meaning": "公園"
+          },
+          {
+            "id": "w10",
+            "jp": "花",
+            "reading": "はな",
+            "pos": "名",
+            "meaning": "花"
+          },
+          {
+            "id": "w11",
+            "jp": "取る",
+            "reading": "とる",
+            "pos": "動",
+            "meaning": "拿取"
+          },
+          {
+            "id": "w12",
+            "jp": "撮る",
+            "reading": "とる",
+            "pos": "動",
+            "meaning": "拍攝"
+          },
+          {
+            "id": "w13",
+            "jp": "静か",
+            "reading": "しずか",
+            "pos": "形動",
+            "meaning": "安靜"
+          },
+          {
+            "id": "w14",
+            "jp": "水",
+            "reading": "みず",
+            "pos": "名",
+            "meaning": "水"
+          },
+          {
+            "id": "w15",
+            "jp": "場所",
+            "reading": "ばしょ",
+            "pos": "名",
+            "meaning": "場所"
+          },
+          {
+            "id": "w16",
+            "jp": "飲む",
+            "reading": "のむ",
+            "pos": "動",
+            "meaning": "喝"
+          },
+          {
+            "id": "w17",
+            "jp": "実験",
+            "reading": "じっけん",
+            "pos": "名",
+            "meaning": "實驗"
+          },
+          {
+            "id": "w18",
+            "jp": "手袋",
+            "reading": "てぶくろ",
+            "pos": "名",
+            "meaning": "手套"
+          },
+          {
+            "id": "w19",
+            "jp": "機械",
+            "reading": "きかい",
+            "pos": "名",
+            "meaning": "機器"
+          },
+          {
+            "id": "w20",
+            "jp": "触る",
+            "reading": "さわる",
+            "pos": "動",
+            "meaning": "觸碰"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "day": 22,
+      "title": "願望、邀請、喜好",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "週末の予定",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。<ruby>週末<rt>しゅうまつ</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいです。",
+              "zh": "我喜歡電影，週末想看電影。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "友達との昼食",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べたいです。「いっしょに<ruby>食<rt>た</rt></ruby>べませんか」と<ruby>聞<rt>き</rt></ruby>きます。",
+              "zh": "想和朋友吃午餐，問對方要不要一起吃。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "冬のイベント",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>町<rt>まち</rt></ruby>に<ruby>冬<rt>ふゆ</rt></ruby>のイベントがあります。<ruby>家族<rt>かぞく</rt></ruby>と<ruby>行<rt>い</rt></ruby>きたいです。<ruby>音楽<rt>おんがく</rt></ruby>も<ruby>聞<rt>き</rt></ruby>きたいです。",
+              "zh": "城鎮有冬季活動，想和家人去，也想聽音樂。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "大学での目標",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>したいです。<ruby>新<rt>あたら</rt></ruby>しい<ruby>友達<rt>ともだち</rt></ruby>も<ruby>作<rt>つく</rt></ruby>りたいです。",
+              "zh": "想在東京大學學日文，也想交新朋友。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "研究の目標",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>科学<rt>かがく</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。<ruby>先生<rt>せんせい</rt></ruby>と<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>をしたいです。",
+              "zh": "我喜歡科學，想和老師研究材料。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "映画",
+          "reading": "えいが",
+          "pos": "名",
+          "meaning": "電影"
+        },
+        {
+          "id": "w2",
+          "jp": "好き",
+          "reading": "すき",
+          "pos": "形動",
+          "meaning": "喜歡"
+        },
+        {
+          "id": "w3",
+          "jp": "週末",
+          "reading": "しゅうまつ",
+          "pos": "名",
+          "meaning": "週末"
+        },
+        {
+          "id": "w4",
+          "jp": "見る",
+          "reading": "みる",
+          "pos": "動",
+          "meaning": "看"
+        },
+        {
+          "id": "w5",
+          "jp": "友達",
+          "reading": "ともだち",
+          "pos": "名",
+          "meaning": "朋友"
+        },
+        {
+          "id": "w6",
+          "jp": "昼ご飯",
+          "reading": "ひるごはん",
+          "pos": "名",
+          "meaning": "午餐"
+        },
+        {
+          "id": "w7",
+          "jp": "食べる",
+          "reading": "たべる",
+          "pos": "動",
+          "meaning": "吃"
+        },
+        {
+          "id": "w8",
+          "jp": "聞く",
+          "reading": "きく",
+          "pos": "動",
+          "meaning": "詢問"
+        },
+        {
+          "id": "w9",
+          "jp": "町",
+          "reading": "まち",
+          "pos": "名",
+          "meaning": "城鎮"
+        },
+        {
+          "id": "w10",
+          "jp": "冬",
+          "reading": "ふゆ",
+          "pos": "名",
+          "meaning": "冬天"
+        },
+        {
+          "id": "w11",
+          "jp": "家族",
+          "reading": "かぞく",
+          "pos": "名",
+          "meaning": "家人"
+        },
+        {
+          "id": "w12",
+          "jp": "音楽",
+          "reading": "おんがく",
+          "pos": "名",
+          "meaning": "音樂"
+        },
+        {
+          "id": "w13",
+          "jp": "日本語",
+          "reading": "にほんご",
+          "pos": "名",
+          "meaning": "日文"
+        },
+        {
+          "id": "w14",
+          "jp": "勉強",
+          "reading": "べんきょう",
+          "pos": "名",
+          "meaning": "學習"
+        },
+        {
+          "id": "w15",
+          "jp": "新しい",
+          "reading": "あたらしい",
+          "pos": "形",
+          "meaning": "新的"
+        },
+        {
+          "id": "w16",
+          "jp": "作る",
+          "reading": "つくる",
+          "pos": "動",
+          "meaning": "製作"
+        },
+        {
+          "id": "w17",
+          "jp": "科学",
+          "reading": "かがく",
+          "pos": "名",
+          "meaning": "科學"
+        },
+        {
+          "id": "w18",
+          "jp": "先生",
+          "reading": "せんせい",
+          "pos": "名",
+          "meaning": "老師"
+        },
+        {
+          "id": "w19",
+          "jp": "材料",
+          "reading": "ざいりょう",
+          "pos": "名",
+          "meaning": "材料"
+        },
+        {
+          "id": "w20",
+          "jp": "研究",
+          "reading": "けんきゅう",
+          "pos": "名",
+          "meaning": "研究"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "たい",
+          "meaning": "動詞ます形去ます加たい。",
+          "example": ""
+        },
+        {
+          "pattern": "ませんか",
+          "meaning": "委婉邀請。",
+          "example": ""
+        },
+        {
+          "pattern": "が好きです",
+          "meaning": "表示喜好。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：喜歡什麼？",
+          "options": [
+            "電影",
+            "週末",
+            "一起吃飯",
+            "朋友"
+          ],
+          "answer": 0,
+          "explanation": "我喜歡電影，週末想看電影。"
+        },
+        {
+          "q": "文章 1：何時想看？",
+          "options": [
+            "週末",
+            "朋友",
+            "一起吃飯",
+            "電影"
+          ],
+          "answer": 0,
+          "explanation": "我喜歡電影，週末想看電影。"
+        },
+        {
+          "q": "文章 2：想和誰吃？",
+          "options": [
+            "朋友",
+            "一起吃飯",
+            "電影",
+            "週末"
+          ],
+          "answer": 0,
+          "explanation": "想和朋友吃午餐，問對方要不要一起吃。"
+        },
+        {
+          "q": "文章 2：邀請做什麼？",
+          "options": [
+            "電影",
+            "一起吃飯",
+            "週末",
+            "朋友"
+          ],
+          "answer": 1,
+          "explanation": "想和朋友吃午餐，問對方要不要一起吃。"
+        },
+        {
+          "q": "文章 3：和誰去？",
+          "options": [
+            "家人",
+            "電影",
+            "朋友",
+            "週末"
+          ],
+          "answer": 0,
+          "explanation": "城鎮有冬季活動，想和家人去，也想聽音樂。"
+        },
+        {
+          "q": "文章 3：還想做什麼？",
+          "options": [
+            "電影",
+            "聽音樂",
+            "週末",
+            "朋友"
+          ],
+          "answer": 1,
+          "explanation": "城鎮有冬季活動，想和家人去，也想聽音樂。"
+        },
+        {
+          "q": "文章 4：想學什麼？",
+          "options": [
+            "朋友",
+            "電影",
+            "日文",
+            "週末"
+          ],
+          "answer": 2,
+          "explanation": "想在東京大學學日文，也想交新朋友。"
+        },
+        {
+          "q": "文章 4：還想做什麼？",
+          "options": [
+            "交朋友",
+            "電影",
+            "週末",
+            "朋友"
+          ],
+          "answer": 0,
+          "explanation": "想在東京大學學日文，也想交新朋友。"
+        },
+        {
+          "q": "文章 5：喜歡什麼？",
+          "options": [
+            "週末",
+            "電影",
+            "朋友",
+            "科學"
+          ],
+          "answer": 3,
+          "explanation": "我喜歡科學，想和老師研究材料。"
+        },
+        {
+          "q": "文章 5：想研究什麼？",
+          "options": [
+            "電影",
+            "朋友",
+            "材料",
+            "週末"
+          ],
+          "answer": 2,
+          "explanation": "我喜歡科學，想和老師研究材料。"
+        },
+        {
+          "q": "「映画」的讀音是？",
+          "options": [
+            "すき",
+            "まち",
+            "えいが",
+            "せんせい"
+          ],
+          "answer": 2,
+          "explanation": "映画（えいが）：電影"
+        },
+        {
+          "q": "「すき」的中文意思是？",
+          "options": [
+            "喜歡",
+            "老師",
+            "朋友",
+            "音樂"
+          ],
+          "answer": 0,
+          "explanation": "好き（すき）：喜歡"
+        },
+        {
+          "q": "「友達」的讀音是？",
+          "options": [
+            "せんせい",
+            "ともだち",
+            "ざいりょう",
+            "べんきょう"
+          ],
+          "answer": 1,
+          "explanation": "友達（ともだち）：朋友"
+        },
+        {
+          "q": "「ひるごはん」的中文意思是？",
+          "options": [
+            "午餐",
+            "朋友",
+            "吃",
+            "材料"
+          ],
+          "answer": 0,
+          "explanation": "昼ご飯（ひるごはん）：午餐"
+        },
+        {
+          "q": "「町」的讀音是？",
+          "options": [
+            "つくる",
+            "べんきょう",
+            "すき",
+            "まち"
+          ],
+          "answer": 3,
+          "explanation": "町（まち）：城鎮"
+        },
+        {
+          "q": "「ふゆ」的中文意思是？",
+          "options": [
+            "午餐",
+            "冬天",
+            "新的",
+            "看"
+          ],
+          "answer": 1,
+          "explanation": "冬（ふゆ）：冬天"
+        },
+        {
+          "q": "「日本語」的讀音是？",
+          "options": [
+            "かぞく",
+            "えいが",
+            "あたらしい",
+            "にほんご"
+          ],
+          "answer": 3,
+          "explanation": "日本語（にほんご）：日文"
+        },
+        {
+          "q": "「べんきょう」的中文意思是？",
+          "options": [
+            "學習",
+            "電影",
+            "材料",
+            "城鎮"
+          ],
+          "answer": 0,
+          "explanation": "勉強（べんきょう）：學習"
+        },
+        {
+          "q": "「科学」的讀音是？",
+          "options": [
+            "かがく",
+            "つくる",
+            "しゅうまつ",
+            "にほんご"
+          ],
+          "answer": 0,
+          "explanation": "科学（かがく）：科學"
+        },
+        {
+          "q": "「せんせい」的中文意思是？",
+          "options": [
+            "製作",
+            "日文",
+            "老師",
+            "詢問"
+          ],
+          "answer": 2,
+          "explanation": "先生（せんせい）：老師"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "映画",
+            "reading": "えいが",
+            "pos": "名",
+            "meaning": "電影"
+          },
+          {
+            "id": "w2",
+            "jp": "好き",
+            "reading": "すき",
+            "pos": "形動",
+            "meaning": "喜歡"
+          },
+          {
+            "id": "w3",
+            "jp": "週末",
+            "reading": "しゅうまつ",
+            "pos": "名",
+            "meaning": "週末"
+          },
+          {
+            "id": "w4",
+            "jp": "見る",
+            "reading": "みる",
+            "pos": "動",
+            "meaning": "看"
+          },
+          {
+            "id": "w5",
+            "jp": "友達",
+            "reading": "ともだち",
+            "pos": "名",
+            "meaning": "朋友"
+          },
+          {
+            "id": "w6",
+            "jp": "昼ご飯",
+            "reading": "ひるごはん",
+            "pos": "名",
+            "meaning": "午餐"
+          },
+          {
+            "id": "w7",
+            "jp": "食べる",
+            "reading": "たべる",
+            "pos": "動",
+            "meaning": "吃"
+          },
+          {
+            "id": "w8",
+            "jp": "聞く",
+            "reading": "きく",
+            "pos": "動",
+            "meaning": "詢問"
+          },
+          {
+            "id": "w9",
+            "jp": "町",
+            "reading": "まち",
+            "pos": "名",
+            "meaning": "城鎮"
+          },
+          {
+            "id": "w10",
+            "jp": "冬",
+            "reading": "ふゆ",
+            "pos": "名",
+            "meaning": "冬天"
+          },
+          {
+            "id": "w11",
+            "jp": "家族",
+            "reading": "かぞく",
+            "pos": "名",
+            "meaning": "家人"
+          },
+          {
+            "id": "w12",
+            "jp": "音楽",
+            "reading": "おんがく",
+            "pos": "名",
+            "meaning": "音樂"
+          },
+          {
+            "id": "w13",
+            "jp": "日本語",
+            "reading": "にほんご",
+            "pos": "名",
+            "meaning": "日文"
+          },
+          {
+            "id": "w14",
+            "jp": "勉強",
+            "reading": "べんきょう",
+            "pos": "名",
+            "meaning": "學習"
+          },
+          {
+            "id": "w15",
+            "jp": "新しい",
+            "reading": "あたらしい",
+            "pos": "形",
+            "meaning": "新的"
+          },
+          {
+            "id": "w16",
+            "jp": "作る",
+            "reading": "つくる",
+            "pos": "動",
+            "meaning": "製作"
+          },
+          {
+            "id": "w17",
+            "jp": "科学",
+            "reading": "かがく",
+            "pos": "名",
+            "meaning": "科學"
+          },
+          {
+            "id": "w18",
+            "jp": "先生",
+            "reading": "せんせい",
+            "pos": "名",
+            "meaning": "老師"
+          },
+          {
+            "id": "w19",
+            "jp": "材料",
+            "reading": "ざいりょう",
+            "pos": "名",
+            "meaning": "材料"
+          },
+          {
+            "id": "w20",
+            "jp": "研究",
+            "reading": "けんきゅう",
+            "pos": "名",
+            "meaning": "研究"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "day": 23,
+      "title": "疑問詞與閱讀線索",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "明日の準備",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>明日<rt>あした</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>です。<ruby>鉛筆<rt>えんぴつ</rt></ruby>と<ruby>時計<rt>とけい</rt></ruby>をかばんに<ruby>入<rt>い</rt></ruby>れます。",
+              "zh": "明天考試，把鉛筆和手錶放進包包。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "駅の待ち合わせ",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>駅<rt>えき</rt></ruby>で<ruby>会<rt>あ</rt></ruby>います。<ruby>時間<rt>じかん</rt></ruby>は<ruby>九時<rt>じ</rt></ruby>です。<ruby>駅<rt>えき</rt></ruby>の<ruby>入口<rt>いりぐち</rt></ruby>で<ruby>待<rt>ま</rt></ruby>ちます。",
+              "zh": "和朋友在車站見面，時間是九點，在入口等候。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "町のお知らせ",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>町<rt>まち</rt></ruby>の<ruby>会館<rt>かいかん</rt></ruby>でイベントがあります。<ruby>午前<rt>ごぜん</rt></ruby>からです。",
+              "zh": "星期日在城鎮會館有活動，從上午開始。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "大学への行き方",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>大学<rt>だいがく</rt></ruby>へはバスで<ruby>行<rt>い</rt></ruby>きます。<ruby>門<rt>もん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>停留所<rt>ていりゅうじょ</rt></ruby>があります。",
+              "zh": "搭公車去大學，校門附近有站牌。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "実験の時間",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>実験<rt>じっけん</rt></ruby>は<ruby>午後<rt>ご</rt></ruby>からです。<ruby>先生<rt>せんせい</rt></ruby>と<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>会<rt>あ</rt></ruby>います。",
+              "zh": "實驗從下午開始，在研究室與老師見面。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "明日",
+          "reading": "あした",
+          "pos": "名",
+          "meaning": "明天"
+        },
+        {
+          "id": "w2",
+          "jp": "試験",
+          "reading": "しけん",
+          "pos": "名",
+          "meaning": "考試"
+        },
+        {
+          "id": "w3",
+          "jp": "鉛筆",
+          "reading": "えんぴつ",
+          "pos": "名",
+          "meaning": "鉛筆"
+        },
+        {
+          "id": "w4",
+          "jp": "時計",
+          "reading": "とけい",
+          "pos": "名",
+          "meaning": "手錶"
+        },
+        {
+          "id": "w5",
+          "jp": "駅",
+          "reading": "えき",
+          "pos": "名",
+          "meaning": "車站"
+        },
+        {
+          "id": "w6",
+          "jp": "時間",
+          "reading": "じかん",
+          "pos": "名",
+          "meaning": "時間"
+        },
+        {
+          "id": "w7",
+          "jp": "入口",
+          "reading": "いりぐち",
+          "pos": "名",
+          "meaning": "入口"
+        },
+        {
+          "id": "w8",
+          "jp": "待つ",
+          "reading": "まつ",
+          "pos": "動",
+          "meaning": "等待"
+        },
+        {
+          "id": "w9",
+          "jp": "日曜日",
+          "reading": "にちようび",
+          "pos": "名",
+          "meaning": "星期日"
+        },
+        {
+          "id": "w10",
+          "jp": "町",
+          "reading": "まち",
+          "pos": "名",
+          "meaning": "城鎮"
+        },
+        {
+          "id": "w11",
+          "jp": "会館",
+          "reading": "かいかん",
+          "pos": "名",
+          "meaning": "會館"
+        },
+        {
+          "id": "w12",
+          "jp": "午前",
+          "reading": "ごぜん",
+          "pos": "名",
+          "meaning": "上午"
+        },
+        {
+          "id": "w13",
+          "jp": "大学",
+          "reading": "だいがく",
+          "pos": "名",
+          "meaning": "大學"
+        },
+        {
+          "id": "w14",
+          "jp": "門",
+          "reading": "もん",
+          "pos": "名",
+          "meaning": "門"
+        },
+        {
+          "id": "w15",
+          "jp": "近く",
+          "reading": "ちかく",
+          "pos": "名",
+          "meaning": "附近"
+        },
+        {
+          "id": "w16",
+          "jp": "停留所",
+          "reading": "ていりゅうじょ",
+          "pos": "名",
+          "meaning": "站牌"
+        },
+        {
+          "id": "w17",
+          "jp": "実験",
+          "reading": "じっけん",
+          "pos": "名",
+          "meaning": "實驗"
+        },
+        {
+          "id": "w18",
+          "jp": "午後",
+          "reading": "ごご",
+          "pos": "名",
+          "meaning": "下午"
+        },
+        {
+          "id": "w19",
+          "jp": "研究室",
+          "reading": "けんきゅうしつ",
+          "pos": "名",
+          "meaning": "研究室"
+        },
+        {
+          "id": "w20",
+          "jp": "会う",
+          "reading": "あう",
+          "pos": "動",
+          "meaning": "見面"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "いつ",
+          "meaning": "詢問時間。",
+          "example": ""
+        },
+        {
+          "pattern": "どこ",
+          "meaning": "詢問地點。",
+          "example": ""
+        },
+        {
+          "pattern": "何",
+          "meaning": "詢問事物，何時讀なんじ。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：何時考試？",
+          "options": [
+            "九點",
+            "車站入口",
+            "明天",
+            "鉛筆和手錶"
+          ],
+          "answer": 2,
+          "explanation": "明天考試，把鉛筆和手錶放進包包。"
+        },
+        {
+          "q": "文章 1：放入什麼？",
+          "options": [
+            "九點",
+            "車站入口",
+            "明天",
+            "鉛筆和手錶"
+          ],
+          "answer": 3,
+          "explanation": "明天考試，把鉛筆和手錶放進包包。"
+        },
+        {
+          "q": "文章 2：幾點？",
+          "options": [
+            "明天",
+            "車站入口",
+            "鉛筆和手錶",
+            "九點"
+          ],
+          "answer": 3,
+          "explanation": "和朋友在車站見面，時間是九點，在入口等候。"
+        },
+        {
+          "q": "文章 2：在哪等？",
+          "options": [
+            "鉛筆和手錶",
+            "明天",
+            "車站入口",
+            "九點"
+          ],
+          "answer": 2,
+          "explanation": "和朋友在車站見面，時間是九點，在入口等候。"
+        },
+        {
+          "q": "文章 3：哪一天？",
+          "options": [
+            "鉛筆和手錶",
+            "明天",
+            "星期日",
+            "九點"
+          ],
+          "answer": 2,
+          "explanation": "星期日在城鎮會館有活動，從上午開始。"
+        },
+        {
+          "q": "文章 3：何時開始？",
+          "options": [
+            "上午",
+            "明天",
+            "九點",
+            "鉛筆和手錶"
+          ],
+          "answer": 0,
+          "explanation": "星期日在城鎮會館有活動，從上午開始。"
+        },
+        {
+          "q": "文章 4：搭什麼？",
+          "options": [
+            "公車",
+            "九點",
+            "明天",
+            "鉛筆和手錶"
+          ],
+          "answer": 0,
+          "explanation": "搭公車去大學，校門附近有站牌。"
+        },
+        {
+          "q": "文章 4：站牌在哪？",
+          "options": [
+            "鉛筆和手錶",
+            "九點",
+            "明天",
+            "校門附近"
+          ],
+          "answer": 3,
+          "explanation": "搭公車去大學，校門附近有站牌。"
+        },
+        {
+          "q": "文章 5：何時實驗？",
+          "options": [
+            "下午",
+            "九點",
+            "鉛筆和手錶",
+            "明天"
+          ],
+          "answer": 0,
+          "explanation": "實驗從下午開始，在研究室與老師見面。"
+        },
+        {
+          "q": "文章 5：在哪見面？",
+          "options": [
+            "鉛筆和手錶",
+            "明天",
+            "研究室",
+            "九點"
+          ],
+          "answer": 2,
+          "explanation": "實驗從下午開始，在研究室與老師見面。"
+        },
+        {
+          "q": "「明日」的讀音是？",
+          "options": [
+            "しけん",
+            "かいかん",
+            "えき",
+            "あした"
+          ],
+          "answer": 3,
+          "explanation": "明日（あした）：明天"
+        },
+        {
+          "q": "「しけん」的中文意思是？",
+          "options": [
+            "等待",
+            "星期日",
+            "實驗",
+            "考試"
+          ],
+          "answer": 3,
+          "explanation": "試験（しけん）：考試"
+        },
+        {
+          "q": "「駅」的讀音是？",
+          "options": [
+            "しけん",
+            "もん",
+            "あした",
+            "えき"
+          ],
+          "answer": 3,
+          "explanation": "駅（えき）：車站"
+        },
+        {
+          "q": "「じかん」的中文意思是？",
+          "options": [
+            "星期日",
+            "手錶",
+            "時間",
+            "鉛筆"
+          ],
+          "answer": 2,
+          "explanation": "時間（じかん）：時間"
+        },
+        {
+          "q": "「日曜日」的讀音是？",
+          "options": [
+            "まち",
+            "じかん",
+            "にちようび",
+            "えんぴつ"
+          ],
+          "answer": 2,
+          "explanation": "日曜日（にちようび）：星期日"
+        },
+        {
+          "q": "「まち」的中文意思是？",
+          "options": [
+            "研究室",
+            "大學",
+            "城鎮",
+            "上午"
+          ],
+          "answer": 2,
+          "explanation": "町（まち）：城鎮"
+        },
+        {
+          "q": "「大学」的讀音是？",
+          "options": [
+            "あう",
+            "だいがく",
+            "にちようび",
+            "けんきゅうしつ"
+          ],
+          "answer": 1,
+          "explanation": "大学（だいがく）：大學"
+        },
+        {
+          "q": "「もん」的中文意思是？",
+          "options": [
+            "見面",
+            "附近",
+            "門",
+            "站牌"
+          ],
+          "answer": 2,
+          "explanation": "門（もん）：門"
+        },
+        {
+          "q": "「実験」的讀音是？",
+          "options": [
+            "いりぐち",
+            "じっけん",
+            "えんぴつ",
+            "もん"
+          ],
+          "answer": 1,
+          "explanation": "実験（じっけん）：實驗"
+        },
+        {
+          "q": "「ごご」的中文意思是？",
+          "options": [
+            "車站",
+            "上午",
+            "下午",
+            "附近"
+          ],
+          "answer": 2,
+          "explanation": "午後（ごご）：下午"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "明日",
+            "reading": "あした",
+            "pos": "名",
+            "meaning": "明天"
+          },
+          {
+            "id": "w2",
+            "jp": "試験",
+            "reading": "しけん",
+            "pos": "名",
+            "meaning": "考試"
+          },
+          {
+            "id": "w3",
+            "jp": "鉛筆",
+            "reading": "えんぴつ",
+            "pos": "名",
+            "meaning": "鉛筆"
+          },
+          {
+            "id": "w4",
+            "jp": "時計",
+            "reading": "とけい",
+            "pos": "名",
+            "meaning": "手錶"
+          },
+          {
+            "id": "w5",
+            "jp": "駅",
+            "reading": "えき",
+            "pos": "名",
+            "meaning": "車站"
+          },
+          {
+            "id": "w6",
+            "jp": "時間",
+            "reading": "じかん",
+            "pos": "名",
+            "meaning": "時間"
+          },
+          {
+            "id": "w7",
+            "jp": "入口",
+            "reading": "いりぐち",
+            "pos": "名",
+            "meaning": "入口"
+          },
+          {
+            "id": "w8",
+            "jp": "待つ",
+            "reading": "まつ",
+            "pos": "動",
+            "meaning": "等待"
+          },
+          {
+            "id": "w9",
+            "jp": "日曜日",
+            "reading": "にちようび",
+            "pos": "名",
+            "meaning": "星期日"
+          },
+          {
+            "id": "w10",
+            "jp": "町",
+            "reading": "まち",
+            "pos": "名",
+            "meaning": "城鎮"
+          },
+          {
+            "id": "w11",
+            "jp": "会館",
+            "reading": "かいかん",
+            "pos": "名",
+            "meaning": "會館"
+          },
+          {
+            "id": "w12",
+            "jp": "午前",
+            "reading": "ごぜん",
+            "pos": "名",
+            "meaning": "上午"
+          },
+          {
+            "id": "w13",
+            "jp": "大学",
+            "reading": "だいがく",
+            "pos": "名",
+            "meaning": "大學"
+          },
+          {
+            "id": "w14",
+            "jp": "門",
+            "reading": "もん",
+            "pos": "名",
+            "meaning": "門"
+          },
+          {
+            "id": "w15",
+            "jp": "近く",
+            "reading": "ちかく",
+            "pos": "名",
+            "meaning": "附近"
+          },
+          {
+            "id": "w16",
+            "jp": "停留所",
+            "reading": "ていりゅうじょ",
+            "pos": "名",
+            "meaning": "站牌"
+          },
+          {
+            "id": "w17",
+            "jp": "実験",
+            "reading": "じっけん",
+            "pos": "名",
+            "meaning": "實驗"
+          },
+          {
+            "id": "w18",
+            "jp": "午後",
+            "reading": "ごご",
+            "pos": "名",
+            "meaning": "下午"
+          },
+          {
+            "id": "w19",
+            "jp": "研究室",
+            "reading": "けんきゅうしつ",
+            "pos": "名",
+            "meaning": "研究室"
+          },
+          {
+            "id": "w20",
+            "jp": "会う",
+            "reading": "あう",
+            "pos": "動",
+            "meaning": "見面"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "day": 24,
+      "title": "考試日輕量複習",
+      "level": "N5",
+      "articles": [
+        {
+          "title": "試験の朝",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。<ruby>八時<rt>はちじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。ゆっくり<ruby>歩<rt>ある</rt></ruby>きます。",
+              "zh": "吃早餐，八點離家，慢慢走。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "試験のあと",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>試験<rt>しけん</rt></ruby>のあと、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>店<rt>みせ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>甘<rt>あま</rt></ruby>いケーキを<ruby>食<rt>た</rt></ruby>べます。",
+              "zh": "考試後和朋友去店裡，吃甜蛋糕。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "冬の休み",
+          "category": "必讀",
+          "sentences": [
+            {
+              "html": "<ruby>町<rt>まち</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>夕方<rt>ゆうがた</rt></ruby>まで<ruby>開<rt>あ</rt></ruby>いています。<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+              "zh": "城鎮的店從早上開到傍晚，有很多人。"
+            }
+          ],
+          "note": "情境模擬・非真實新聞"
+        },
+        {
+          "title": "次の勉強",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いたいです。<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>短<rt>みじか</rt></ruby>い<ruby>文<rt>ぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+              "zh": "想在大學使用日文，每天讀短文。"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "title": "研究室の一日",
+          "category": "延伸",
+          "sentences": [
+            {
+              "html": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>から<ruby>夕方<rt>ゆうがた</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。<ruby>帰<rt>かえ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>机<rt>つくえ</rt></ruby>をきれいにします。",
+              "zh": "在研究室從早工作到傍晚，回去前整理桌子。"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "words": [
+        {
+          "id": "w1",
+          "jp": "朝ご飯",
+          "reading": "あさごはん",
+          "pos": "名",
+          "meaning": "早餐"
+        },
+        {
+          "id": "w2",
+          "jp": "八時",
+          "reading": "はちじ",
+          "pos": "名",
+          "meaning": "八點"
+        },
+        {
+          "id": "w3",
+          "jp": "出る",
+          "reading": "でる",
+          "pos": "動",
+          "meaning": "離開"
+        },
+        {
+          "id": "w4",
+          "jp": "歩く",
+          "reading": "あるく",
+          "pos": "動",
+          "meaning": "走路"
+        },
+        {
+          "id": "w5",
+          "jp": "試験",
+          "reading": "しけん",
+          "pos": "名",
+          "meaning": "考試"
+        },
+        {
+          "id": "w6",
+          "jp": "友達",
+          "reading": "ともだち",
+          "pos": "名",
+          "meaning": "朋友"
+        },
+        {
+          "id": "w7",
+          "jp": "店",
+          "reading": "みせ",
+          "pos": "名",
+          "meaning": "店"
+        },
+        {
+          "id": "w8",
+          "jp": "甘い",
+          "reading": "あまい",
+          "pos": "形",
+          "meaning": "甜"
+        },
+        {
+          "id": "w9",
+          "jp": "町",
+          "reading": "まち",
+          "pos": "名",
+          "meaning": "城鎮"
+        },
+        {
+          "id": "w10",
+          "jp": "夕方",
+          "reading": "ゆうがた",
+          "pos": "名",
+          "meaning": "傍晚"
+        },
+        {
+          "id": "w11",
+          "jp": "開く",
+          "reading": "あく",
+          "pos": "動",
+          "meaning": "開"
+        },
+        {
+          "id": "w12",
+          "jp": "人",
+          "reading": "ひと",
+          "pos": "名",
+          "meaning": "人"
+        },
+        {
+          "id": "w13",
+          "jp": "日本語",
+          "reading": "にほんご",
+          "pos": "名",
+          "meaning": "日文"
+        },
+        {
+          "id": "w14",
+          "jp": "使う",
+          "reading": "つかう",
+          "pos": "動",
+          "meaning": "使用"
+        },
+        {
+          "id": "w15",
+          "jp": "毎日",
+          "reading": "まいにち",
+          "pos": "名",
+          "meaning": "每天"
+        },
+        {
+          "id": "w16",
+          "jp": "短い",
+          "reading": "みじかい",
+          "pos": "形",
+          "meaning": "短"
+        },
+        {
+          "id": "w17",
+          "jp": "研究室",
+          "reading": "けんきゅうしつ",
+          "pos": "名",
+          "meaning": "研究室"
+        },
+        {
+          "id": "w18",
+          "jp": "働く",
+          "reading": "はたらく",
+          "pos": "動",
+          "meaning": "工作"
+        },
+        {
+          "id": "w19",
+          "jp": "帰る",
+          "reading": "かえる",
+          "pos": "動",
+          "meaning": "回去"
+        },
+        {
+          "id": "w20",
+          "jp": "机",
+          "reading": "つくえ",
+          "pos": "名",
+          "meaning": "桌子"
+        }
+      ],
+      "grammar": [
+        {
+          "pattern": "に",
+          "meaning": "具體時間或目的地。",
+          "example": ""
+        },
+        {
+          "pattern": "から",
+          "meaning": "起點。",
+          "example": ""
+        },
+        {
+          "pattern": "まで",
+          "meaning": "終點。",
+          "example": ""
+        }
+      ],
+      "quiz": [
+        {
+          "q": "文章 1：幾點出門？",
+          "options": [
+            "蛋糕",
+            "慢慢走",
+            "朋友",
+            "八點"
+          ],
+          "answer": 3,
+          "explanation": "吃早餐，八點離家，慢慢走。"
+        },
+        {
+          "q": "文章 1：怎麼走？",
+          "options": [
+            "蛋糕",
+            "朋友",
+            "八點",
+            "慢慢走"
+          ],
+          "answer": 3,
+          "explanation": "吃早餐，八點離家，慢慢走。"
+        },
+        {
+          "q": "文章 2：和誰去？",
+          "options": [
+            "八點",
+            "朋友",
+            "蛋糕",
+            "慢慢走"
+          ],
+          "answer": 1,
+          "explanation": "考試後和朋友去店裡，吃甜蛋糕。"
+        },
+        {
+          "q": "文章 2：吃什麼？",
+          "options": [
+            "朋友",
+            "蛋糕",
+            "慢慢走",
+            "八點"
+          ],
+          "answer": 1,
+          "explanation": "考試後和朋友去店裡，吃甜蛋糕。"
+        },
+        {
+          "q": "文章 3：開到何時？",
+          "options": [
+            "八點",
+            "慢慢走",
+            "朋友",
+            "傍晚"
+          ],
+          "answer": 3,
+          "explanation": "城鎮的店從早上開到傍晚，有很多人。"
+        },
+        {
+          "q": "文章 3：人多嗎？",
+          "options": [
+            "慢慢走",
+            "多",
+            "八點",
+            "朋友"
+          ],
+          "answer": 1,
+          "explanation": "城鎮的店從早上開到傍晚，有很多人。"
+        },
+        {
+          "q": "文章 4：想使用什麼？",
+          "options": [
+            "慢慢走",
+            "朋友",
+            "八點",
+            "日文"
+          ],
+          "answer": 3,
+          "explanation": "想在大學使用日文，每天讀短文。"
+        },
+        {
+          "q": "文章 4：每天讀什麼？",
+          "options": [
+            "慢慢走",
+            "八點",
+            "短文",
+            "朋友"
+          ],
+          "answer": 2,
+          "explanation": "想在大學使用日文，每天讀短文。"
+        },
+        {
+          "q": "文章 5：工作到何時？",
+          "options": [
+            "傍晚",
+            "朋友",
+            "八點",
+            "慢慢走"
+          ],
+          "answer": 0,
+          "explanation": "在研究室從早工作到傍晚，回去前整理桌子。"
+        },
+        {
+          "q": "文章 5：回去前做什麼？",
+          "options": [
+            "整理桌子",
+            "八點",
+            "慢慢走",
+            "朋友"
+          ],
+          "answer": 0,
+          "explanation": "在研究室從早工作到傍晚，回去前整理桌子。"
+        },
+        {
+          "q": "「朝ご飯」的讀音是？",
+          "options": [
+            "みじかい",
+            "つかう",
+            "あさごはん",
+            "あまい"
+          ],
+          "answer": 2,
+          "explanation": "朝ご飯（あさごはん）：早餐"
+        },
+        {
+          "q": "「はちじ」的中文意思是？",
+          "options": [
+            "早餐",
+            "八點",
+            "人",
+            "桌子"
+          ],
+          "answer": 1,
+          "explanation": "八時（はちじ）：八點"
+        },
+        {
+          "q": "「試験」的讀音是？",
+          "options": [
+            "みせ",
+            "つかう",
+            "ひと",
+            "しけん"
+          ],
+          "answer": 3,
+          "explanation": "試験（しけん）：考試"
+        },
+        {
+          "q": "「ともだち」的中文意思是？",
+          "options": [
+            "八點",
+            "回去",
+            "朋友",
+            "使用"
+          ],
+          "answer": 2,
+          "explanation": "友達（ともだち）：朋友"
+        },
+        {
+          "q": "「町」的讀音是？",
+          "options": [
+            "あるく",
+            "まち",
+            "ひと",
+            "ともだち"
+          ],
+          "answer": 1,
+          "explanation": "町（まち）：城鎮"
+        },
+        {
+          "q": "「ゆうがた」的中文意思是？",
+          "options": [
+            "傍晚",
+            "早餐",
+            "人",
+            "回去"
+          ],
+          "answer": 0,
+          "explanation": "夕方（ゆうがた）：傍晚"
+        },
+        {
+          "q": "「日本語」的讀音是？",
+          "options": [
+            "はたらく",
+            "にほんご",
+            "けんきゅうしつ",
+            "まち"
+          ],
+          "answer": 1,
+          "explanation": "日本語（にほんご）：日文"
+        },
+        {
+          "q": "「つかう」的中文意思是？",
+          "options": [
+            "桌子",
+            "回去",
+            "使用",
+            "離開"
+          ],
+          "answer": 2,
+          "explanation": "使う（つかう）：使用"
+        },
+        {
+          "q": "「研究室」的讀音是？",
+          "options": [
+            "けんきゅうしつ",
+            "しけん",
+            "にほんご",
+            "あまい"
+          ],
+          "answer": 0,
+          "explanation": "研究室（けんきゅうしつ）：研究室"
+        },
+        {
+          "q": "「はたらく」的中文意思是？",
+          "options": [
+            "傍晚",
+            "八點",
+            "工作",
+            "短"
+          ],
+          "answer": 2,
+          "explanation": "働く（はたらく）：工作"
+        }
+      ],
+      "series": {
+        "title": "核心單字回想",
+        "words": [
+          {
+            "id": "w1",
+            "jp": "朝ご飯",
+            "reading": "あさごはん",
+            "pos": "名",
+            "meaning": "早餐"
+          },
+          {
+            "id": "w2",
+            "jp": "八時",
+            "reading": "はちじ",
+            "pos": "名",
+            "meaning": "八點"
+          },
+          {
+            "id": "w3",
+            "jp": "出る",
+            "reading": "でる",
+            "pos": "動",
+            "meaning": "離開"
+          },
+          {
+            "id": "w4",
+            "jp": "歩く",
+            "reading": "あるく",
+            "pos": "動",
+            "meaning": "走路"
+          },
+          {
+            "id": "w5",
+            "jp": "試験",
+            "reading": "しけん",
+            "pos": "名",
+            "meaning": "考試"
+          },
+          {
+            "id": "w6",
+            "jp": "友達",
+            "reading": "ともだち",
+            "pos": "名",
+            "meaning": "朋友"
+          },
+          {
+            "id": "w7",
+            "jp": "店",
+            "reading": "みせ",
+            "pos": "名",
+            "meaning": "店"
+          },
+          {
+            "id": "w8",
+            "jp": "甘い",
+            "reading": "あまい",
+            "pos": "形",
+            "meaning": "甜"
+          },
+          {
+            "id": "w9",
+            "jp": "町",
+            "reading": "まち",
+            "pos": "名",
+            "meaning": "城鎮"
+          },
+          {
+            "id": "w10",
+            "jp": "夕方",
+            "reading": "ゆうがた",
+            "pos": "名",
+            "meaning": "傍晚"
+          },
+          {
+            "id": "w11",
+            "jp": "開く",
+            "reading": "あく",
+            "pos": "動",
+            "meaning": "開"
+          },
+          {
+            "id": "w12",
+            "jp": "人",
+            "reading": "ひと",
+            "pos": "名",
+            "meaning": "人"
+          },
+          {
+            "id": "w13",
+            "jp": "日本語",
+            "reading": "にほんご",
+            "pos": "名",
+            "meaning": "日文"
+          },
+          {
+            "id": "w14",
+            "jp": "使う",
+            "reading": "つかう",
+            "pos": "動",
+            "meaning": "使用"
+          },
+          {
+            "id": "w15",
+            "jp": "毎日",
+            "reading": "まいにち",
+            "pos": "名",
+            "meaning": "每天"
+          },
+          {
+            "id": "w16",
+            "jp": "短い",
+            "reading": "みじかい",
+            "pos": "形",
+            "meaning": "短"
+          },
+          {
+            "id": "w17",
+            "jp": "研究室",
+            "reading": "けんきゅうしつ",
+            "pos": "名",
+            "meaning": "研究室"
+          },
+          {
+            "id": "w18",
+            "jp": "働く",
+            "reading": "はたらく",
+            "pos": "動",
+            "meaning": "工作"
+          },
+          {
+            "id": "w19",
+            "jp": "帰る",
+            "reading": "かえる",
+            "pos": "動",
+            "meaning": "回去"
+          },
+          {
+            "id": "w20",
+            "jp": "机",
+            "reading": "つくえ",
+            "pos": "名",
+            "meaning": "桌子"
+          }
+        ]
+      }
     }
   ]
 }
