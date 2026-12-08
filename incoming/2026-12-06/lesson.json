@@ -1,0 +1,590 @@
+{
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "day": 24,
+  "title": "考試日輕量複習",
+  "level": "N5",
+  "articles": [
+    {
+      "title": "試験の朝",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。<ruby>八時<rt>はちじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。ゆっくり<ruby>歩<rt>ある</rt></ruby>きます。",
+          "zh": "吃早餐，八點離家，慢慢走。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "試験のあと",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>試験<rt>しけん</rt></ruby>のあと、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>店<rt>みせ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>甘<rt>あま</rt></ruby>いケーキを<ruby>食<rt>た</rt></ruby>べます。",
+          "zh": "考試後和朋友去店裡，吃甜蛋糕。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "冬の休み",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>町<rt>まち</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>は<ruby>朝<rt>あさ</rt></ruby>から<ruby>夕方<rt>ゆうがた</rt></ruby>まで<ruby>開<rt>あ</rt></ruby>いています。<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+          "zh": "城鎮的店從早上開到傍晚，有很多人。"
+        }
+      ],
+      "note": "情境模擬・非真實新聞"
+    },
+    {
+      "title": "次の勉強",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いたいです。<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>短<rt>みじか</rt></ruby>い<ruby>文<rt>ぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "zh": "想在大學使用日文，每天讀短文。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "研究室の一日",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>朝<rt>あさ</rt></ruby>から<ruby>夕方<rt>ゆうがた</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。<ruby>帰<rt>かえ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に<ruby>机<rt>つくえ</rt></ruby>をきれいにします。",
+          "zh": "在研究室從早工作到傍晚，回去前整理桌子。"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "jp": "朝ご飯",
+      "reading": "あさごはん",
+      "pos": "名",
+      "meaning": "早餐"
+    },
+    {
+      "id": "w2",
+      "jp": "八時",
+      "reading": "はちじ",
+      "pos": "名",
+      "meaning": "八點"
+    },
+    {
+      "id": "w3",
+      "jp": "出る",
+      "reading": "でる",
+      "pos": "動",
+      "meaning": "離開"
+    },
+    {
+      "id": "w4",
+      "jp": "歩く",
+      "reading": "あるく",
+      "pos": "動",
+      "meaning": "走路"
+    },
+    {
+      "id": "w5",
+      "jp": "試験",
+      "reading": "しけん",
+      "pos": "名",
+      "meaning": "考試"
+    },
+    {
+      "id": "w6",
+      "jp": "友達",
+      "reading": "ともだち",
+      "pos": "名",
+      "meaning": "朋友"
+    },
+    {
+      "id": "w7",
+      "jp": "店",
+      "reading": "みせ",
+      "pos": "名",
+      "meaning": "店"
+    },
+    {
+      "id": "w8",
+      "jp": "甘い",
+      "reading": "あまい",
+      "pos": "形",
+      "meaning": "甜"
+    },
+    {
+      "id": "w9",
+      "jp": "町",
+      "reading": "まち",
+      "pos": "名",
+      "meaning": "城鎮"
+    },
+    {
+      "id": "w10",
+      "jp": "夕方",
+      "reading": "ゆうがた",
+      "pos": "名",
+      "meaning": "傍晚"
+    },
+    {
+      "id": "w11",
+      "jp": "開く",
+      "reading": "あく",
+      "pos": "動",
+      "meaning": "開"
+    },
+    {
+      "id": "w12",
+      "jp": "人",
+      "reading": "ひと",
+      "pos": "名",
+      "meaning": "人"
+    },
+    {
+      "id": "w13",
+      "jp": "日本語",
+      "reading": "にほんご",
+      "pos": "名",
+      "meaning": "日文"
+    },
+    {
+      "id": "w14",
+      "jp": "使う",
+      "reading": "つかう",
+      "pos": "動",
+      "meaning": "使用"
+    },
+    {
+      "id": "w15",
+      "jp": "毎日",
+      "reading": "まいにち",
+      "pos": "名",
+      "meaning": "每天"
+    },
+    {
+      "id": "w16",
+      "jp": "短い",
+      "reading": "みじかい",
+      "pos": "形",
+      "meaning": "短"
+    },
+    {
+      "id": "w17",
+      "jp": "研究室",
+      "reading": "けんきゅうしつ",
+      "pos": "名",
+      "meaning": "研究室"
+    },
+    {
+      "id": "w18",
+      "jp": "働く",
+      "reading": "はたらく",
+      "pos": "動",
+      "meaning": "工作"
+    },
+    {
+      "id": "w19",
+      "jp": "帰る",
+      "reading": "かえる",
+      "pos": "動",
+      "meaning": "回去"
+    },
+    {
+      "id": "w20",
+      "jp": "机",
+      "reading": "つくえ",
+      "pos": "名",
+      "meaning": "桌子"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "に",
+      "meaning": "具體時間或目的地。",
+      "example": ""
+    },
+    {
+      "pattern": "から",
+      "meaning": "起點。",
+      "example": ""
+    },
+    {
+      "pattern": "まで",
+      "meaning": "終點。",
+      "example": ""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "文章 1：幾點出門？",
+      "options": [
+        "蛋糕",
+        "慢慢走",
+        "朋友",
+        "八點"
+      ],
+      "answer": 3,
+      "explanation": "吃早餐，八點離家，慢慢走。"
+    },
+    {
+      "q": "文章 1：怎麼走？",
+      "options": [
+        "蛋糕",
+        "朋友",
+        "八點",
+        "慢慢走"
+      ],
+      "answer": 3,
+      "explanation": "吃早餐，八點離家，慢慢走。"
+    },
+    {
+      "q": "文章 2：和誰去？",
+      "options": [
+        "八點",
+        "朋友",
+        "蛋糕",
+        "慢慢走"
+      ],
+      "answer": 1,
+      "explanation": "考試後和朋友去店裡，吃甜蛋糕。"
+    },
+    {
+      "q": "文章 2：吃什麼？",
+      "options": [
+        "朋友",
+        "蛋糕",
+        "慢慢走",
+        "八點"
+      ],
+      "answer": 1,
+      "explanation": "考試後和朋友去店裡，吃甜蛋糕。"
+    },
+    {
+      "q": "文章 3：開到何時？",
+      "options": [
+        "八點",
+        "慢慢走",
+        "朋友",
+        "傍晚"
+      ],
+      "answer": 3,
+      "explanation": "城鎮的店從早上開到傍晚，有很多人。"
+    },
+    {
+      "q": "文章 3：人多嗎？",
+      "options": [
+        "慢慢走",
+        "多",
+        "八點",
+        "朋友"
+      ],
+      "answer": 1,
+      "explanation": "城鎮的店從早上開到傍晚，有很多人。"
+    },
+    {
+      "q": "文章 4：想使用什麼？",
+      "options": [
+        "慢慢走",
+        "朋友",
+        "八點",
+        "日文"
+      ],
+      "answer": 3,
+      "explanation": "想在大學使用日文，每天讀短文。"
+    },
+    {
+      "q": "文章 4：每天讀什麼？",
+      "options": [
+        "慢慢走",
+        "八點",
+        "短文",
+        "朋友"
+      ],
+      "answer": 2,
+      "explanation": "想在大學使用日文，每天讀短文。"
+    },
+    {
+      "q": "文章 5：工作到何時？",
+      "options": [
+        "傍晚",
+        "朋友",
+        "八點",
+        "慢慢走"
+      ],
+      "answer": 0,
+      "explanation": "在研究室從早工作到傍晚，回去前整理桌子。"
+    },
+    {
+      "q": "文章 5：回去前做什麼？",
+      "options": [
+        "整理桌子",
+        "八點",
+        "慢慢走",
+        "朋友"
+      ],
+      "answer": 0,
+      "explanation": "在研究室從早工作到傍晚，回去前整理桌子。"
+    },
+    {
+      "q": "「朝ご飯」的讀音是？",
+      "options": [
+        "みじかい",
+        "つかう",
+        "あさごはん",
+        "あまい"
+      ],
+      "answer": 2,
+      "explanation": "朝ご飯（あさごはん）：早餐"
+    },
+    {
+      "q": "「はちじ」的中文意思是？",
+      "options": [
+        "早餐",
+        "八點",
+        "人",
+        "桌子"
+      ],
+      "answer": 1,
+      "explanation": "八時（はちじ）：八點"
+    },
+    {
+      "q": "「試験」的讀音是？",
+      "options": [
+        "みせ",
+        "つかう",
+        "ひと",
+        "しけん"
+      ],
+      "answer": 3,
+      "explanation": "試験（しけん）：考試"
+    },
+    {
+      "q": "「ともだち」的中文意思是？",
+      "options": [
+        "八點",
+        "回去",
+        "朋友",
+        "使用"
+      ],
+      "answer": 2,
+      "explanation": "友達（ともだち）：朋友"
+    },
+    {
+      "q": "「町」的讀音是？",
+      "options": [
+        "あるく",
+        "まち",
+        "ひと",
+        "ともだち"
+      ],
+      "answer": 1,
+      "explanation": "町（まち）：城鎮"
+    },
+    {
+      "q": "「ゆうがた」的中文意思是？",
+      "options": [
+        "傍晚",
+        "早餐",
+        "人",
+        "回去"
+      ],
+      "answer": 0,
+      "explanation": "夕方（ゆうがた）：傍晚"
+    },
+    {
+      "q": "「日本語」的讀音是？",
+      "options": [
+        "はたらく",
+        "にほんご",
+        "けんきゅうしつ",
+        "まち"
+      ],
+      "answer": 1,
+      "explanation": "日本語（にほんご）：日文"
+    },
+    {
+      "q": "「つかう」的中文意思是？",
+      "options": [
+        "桌子",
+        "回去",
+        "使用",
+        "離開"
+      ],
+      "answer": 2,
+      "explanation": "使う（つかう）：使用"
+    },
+    {
+      "q": "「研究室」的讀音是？",
+      "options": [
+        "けんきゅうしつ",
+        "しけん",
+        "にほんご",
+        "あまい"
+      ],
+      "answer": 0,
+      "explanation": "研究室（けんきゅうしつ）：研究室"
+    },
+    {
+      "q": "「はたらく」的中文意思是？",
+      "options": [
+        "傍晚",
+        "八點",
+        "工作",
+        "短"
+      ],
+      "answer": 2,
+      "explanation": "働く（はたらく）：工作"
+    }
+  ],
+  "series": {
+    "title": "核心單字回想",
+    "words": [
+      {
+        "id": "w1",
+        "jp": "朝ご飯",
+        "reading": "あさごはん",
+        "pos": "名",
+        "meaning": "早餐"
+      },
+      {
+        "id": "w2",
+        "jp": "八時",
+        "reading": "はちじ",
+        "pos": "名",
+        "meaning": "八點"
+      },
+      {
+        "id": "w3",
+        "jp": "出る",
+        "reading": "でる",
+        "pos": "動",
+        "meaning": "離開"
+      },
+      {
+        "id": "w4",
+        "jp": "歩く",
+        "reading": "あるく",
+        "pos": "動",
+        "meaning": "走路"
+      },
+      {
+        "id": "w5",
+        "jp": "試験",
+        "reading": "しけん",
+        "pos": "名",
+        "meaning": "考試"
+      },
+      {
+        "id": "w6",
+        "jp": "友達",
+        "reading": "ともだち",
+        "pos": "名",
+        "meaning": "朋友"
+      },
+      {
+        "id": "w7",
+        "jp": "店",
+        "reading": "みせ",
+        "pos": "名",
+        "meaning": "店"
+      },
+      {
+        "id": "w8",
+        "jp": "甘い",
+        "reading": "あまい",
+        "pos": "形",
+        "meaning": "甜"
+      },
+      {
+        "id": "w9",
+        "jp": "町",
+        "reading": "まち",
+        "pos": "名",
+        "meaning": "城鎮"
+      },
+      {
+        "id": "w10",
+        "jp": "夕方",
+        "reading": "ゆうがた",
+        "pos": "名",
+        "meaning": "傍晚"
+      },
+      {
+        "id": "w11",
+        "jp": "開く",
+        "reading": "あく",
+        "pos": "動",
+        "meaning": "開"
+      },
+      {
+        "id": "w12",
+        "jp": "人",
+        "reading": "ひと",
+        "pos": "名",
+        "meaning": "人"
+      },
+      {
+        "id": "w13",
+        "jp": "日本語",
+        "reading": "にほんご",
+        "pos": "名",
+        "meaning": "日文"
+      },
+      {
+        "id": "w14",
+        "jp": "使う",
+        "reading": "つかう",
+        "pos": "動",
+        "meaning": "使用"
+      },
+      {
+        "id": "w15",
+        "jp": "毎日",
+        "reading": "まいにち",
+        "pos": "名",
+        "meaning": "每天"
+      },
+      {
+        "id": "w16",
+        "jp": "短い",
+        "reading": "みじかい",
+        "pos": "形",
+        "meaning": "短"
+      },
+      {
+        "id": "w17",
+        "jp": "研究室",
+        "reading": "けんきゅうしつ",
+        "pos": "名",
+        "meaning": "研究室"
+      },
+      {
+        "id": "w18",
+        "jp": "働く",
+        "reading": "はたらく",
+        "pos": "動",
+        "meaning": "工作"
+      },
+      {
+        "id": "w19",
+        "jp": "帰る",
+        "reading": "かえる",
+        "pos": "動",
+        "meaning": "回去"
+      },
+      {
+        "id": "w20",
+        "jp": "机",
+        "reading": "つくえ",
+        "pos": "名",
+        "meaning": "桌子"
+      }
+    ]
+  }
+}

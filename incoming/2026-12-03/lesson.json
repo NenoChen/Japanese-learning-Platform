@@ -1,0 +1,590 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "day": 21,
+  "title": "請求、許可與禁止",
+  "level": "N5",
+  "articles": [
+    {
+      "title": "教室のお願い",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>先生<rt>せんせい</rt></ruby>は「<ruby>本<rt>ほん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いてください」と<ruby>言<rt>い</rt></ruby>います。<ruby>名前<rt>なまえ</rt></ruby>も<ruby>書<rt>か</rt></ruby>いてください。",
+          "zh": "老師說請打開書，也請寫名字。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "電車の中",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>電話<rt>でんわ</rt></ruby>をしてはいけません。<ruby>音楽<rt>おんがく</rt></ruby>はイヤホンで<ruby>聞<rt>き</rt></ruby>いてもいいです。",
+          "zh": "電車內不可打電話，可以用耳機聽音樂。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "公園の案内",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>公園<rt>こうえん</rt></ruby>では<ruby>花<rt>はな</rt></ruby>を<ruby>取<rt>と</rt></ruby>ってはいけません。<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいです。",
+          "zh": "公園不可摘花，可以拍照。"
+        }
+      ],
+      "note": "情境模擬・非真實新聞"
+    },
+    {
+      "title": "図書館のルール",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>図書館<rt>としょかん</rt></ruby>では<ruby>静<rt>しず</rt></ruby>かにしてください。<ruby>水<rt>みず</rt></ruby>は<ruby>決<rt>き</rt></ruby>められた<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>飲<rt>の</rt></ruby>んでください。",
+          "zh": "圖書館請保持安靜，請在指定場所喝水。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "研究室の安全",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>実験<rt>じっけん</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>手袋<rt>てぶくろ</rt></ruby>をしてください。<ruby>機械<rt>きかい</rt></ruby>に<ruby>勝手<rt>かって</rt></ruby>に<ruby>触<rt>さわ</rt></ruby>ってはいけません。",
+          "zh": "實驗前請戴手套，不可擅自碰機器。"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "jp": "先生",
+      "reading": "せんせい",
+      "pos": "名",
+      "meaning": "老師"
+    },
+    {
+      "id": "w2",
+      "jp": "開く",
+      "reading": "ひらく",
+      "pos": "動",
+      "meaning": "打開"
+    },
+    {
+      "id": "w3",
+      "jp": "言う",
+      "reading": "いう",
+      "pos": "動",
+      "meaning": "說"
+    },
+    {
+      "id": "w4",
+      "jp": "名前",
+      "reading": "なまえ",
+      "pos": "名",
+      "meaning": "名字"
+    },
+    {
+      "id": "w5",
+      "jp": "電車",
+      "reading": "でんしゃ",
+      "pos": "名",
+      "meaning": "電車"
+    },
+    {
+      "id": "w6",
+      "jp": "電話",
+      "reading": "でんわ",
+      "pos": "名",
+      "meaning": "電話"
+    },
+    {
+      "id": "w7",
+      "jp": "音楽",
+      "reading": "おんがく",
+      "pos": "名",
+      "meaning": "音樂"
+    },
+    {
+      "id": "w8",
+      "jp": "聞く",
+      "reading": "きく",
+      "pos": "動",
+      "meaning": "聽"
+    },
+    {
+      "id": "w9",
+      "jp": "公園",
+      "reading": "こうえん",
+      "pos": "名",
+      "meaning": "公園"
+    },
+    {
+      "id": "w10",
+      "jp": "花",
+      "reading": "はな",
+      "pos": "名",
+      "meaning": "花"
+    },
+    {
+      "id": "w11",
+      "jp": "取る",
+      "reading": "とる",
+      "pos": "動",
+      "meaning": "拿取"
+    },
+    {
+      "id": "w12",
+      "jp": "撮る",
+      "reading": "とる",
+      "pos": "動",
+      "meaning": "拍攝"
+    },
+    {
+      "id": "w13",
+      "jp": "静か",
+      "reading": "しずか",
+      "pos": "形動",
+      "meaning": "安靜"
+    },
+    {
+      "id": "w14",
+      "jp": "水",
+      "reading": "みず",
+      "pos": "名",
+      "meaning": "水"
+    },
+    {
+      "id": "w15",
+      "jp": "場所",
+      "reading": "ばしょ",
+      "pos": "名",
+      "meaning": "場所"
+    },
+    {
+      "id": "w16",
+      "jp": "飲む",
+      "reading": "のむ",
+      "pos": "動",
+      "meaning": "喝"
+    },
+    {
+      "id": "w17",
+      "jp": "実験",
+      "reading": "じっけん",
+      "pos": "名",
+      "meaning": "實驗"
+    },
+    {
+      "id": "w18",
+      "jp": "手袋",
+      "reading": "てぶくろ",
+      "pos": "名",
+      "meaning": "手套"
+    },
+    {
+      "id": "w19",
+      "jp": "機械",
+      "reading": "きかい",
+      "pos": "名",
+      "meaning": "機器"
+    },
+    {
+      "id": "w20",
+      "jp": "触る",
+      "reading": "さわる",
+      "pos": "動",
+      "meaning": "觸碰"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "てください",
+      "meaning": "請做。",
+      "example": ""
+    },
+    {
+      "pattern": "てもいいです",
+      "meaning": "可以做。",
+      "example": ""
+    },
+    {
+      "pattern": "てはいけません",
+      "meaning": "不可以做。",
+      "example": ""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "文章 1：打開什麼？",
+      "options": [
+        "音樂",
+        "書",
+        "名字",
+        "打電話"
+      ],
+      "answer": 1,
+      "explanation": "老師說請打開書，也請寫名字。"
+    },
+    {
+      "q": "文章 1：寫什麼？",
+      "options": [
+        "書",
+        "打電話",
+        "音樂",
+        "名字"
+      ],
+      "answer": 3,
+      "explanation": "老師說請打開書，也請寫名字。"
+    },
+    {
+      "q": "文章 2：禁止什麼？",
+      "options": [
+        "音樂",
+        "名字",
+        "書",
+        "打電話"
+      ],
+      "answer": 3,
+      "explanation": "電車內不可打電話，可以用耳機聽音樂。"
+    },
+    {
+      "q": "文章 2：可以聽什麼？",
+      "options": [
+        "打電話",
+        "名字",
+        "音樂",
+        "書"
+      ],
+      "answer": 2,
+      "explanation": "電車內不可打電話，可以用耳機聽音樂。"
+    },
+    {
+      "q": "文章 3：不可做什麼？",
+      "options": [
+        "書",
+        "打電話",
+        "名字",
+        "摘花"
+      ],
+      "answer": 3,
+      "explanation": "公園不可摘花，可以拍照。"
+    },
+    {
+      "q": "文章 3：可以做什麼？",
+      "options": [
+        "書",
+        "拍照",
+        "打電話",
+        "名字"
+      ],
+      "answer": 1,
+      "explanation": "公園不可摘花，可以拍照。"
+    },
+    {
+      "q": "文章 4：要保持什麼？",
+      "options": [
+        "名字",
+        "書",
+        "打電話",
+        "安靜"
+      ],
+      "answer": 3,
+      "explanation": "圖書館請保持安靜，請在指定場所喝水。"
+    },
+    {
+      "q": "文章 4：在哪喝水？",
+      "options": [
+        "指定場所",
+        "名字",
+        "書",
+        "打電話"
+      ],
+      "answer": 0,
+      "explanation": "圖書館請保持安靜，請在指定場所喝水。"
+    },
+    {
+      "q": "文章 5：要戴什麼？",
+      "options": [
+        "打電話",
+        "名字",
+        "書",
+        "手套"
+      ],
+      "answer": 3,
+      "explanation": "實驗前請戴手套，不可擅自碰機器。"
+    },
+    {
+      "q": "文章 5：不可擅自碰什麼？",
+      "options": [
+        "名字",
+        "機器",
+        "書",
+        "打電話"
+      ],
+      "answer": 1,
+      "explanation": "實驗前請戴手套，不可擅自碰機器。"
+    },
+    {
+      "q": "「先生」的讀音是？",
+      "options": [
+        "きく",
+        "せんせい",
+        "ひらく",
+        "みず"
+      ],
+      "answer": 1,
+      "explanation": "先生（せんせい）：老師"
+    },
+    {
+      "q": "「ひらく」的中文意思是？",
+      "options": [
+        "公園",
+        "手套",
+        "安靜",
+        "打開"
+      ],
+      "answer": 3,
+      "explanation": "開く（ひらく）：打開"
+    },
+    {
+      "q": "「電車」的讀音是？",
+      "options": [
+        "はな",
+        "きかい",
+        "とる",
+        "でんしゃ"
+      ],
+      "answer": 3,
+      "explanation": "電車（でんしゃ）：電車"
+    },
+    {
+      "q": "「でんわ」的中文意思是？",
+      "options": [
+        "觸碰",
+        "聽",
+        "打開",
+        "電話"
+      ],
+      "answer": 3,
+      "explanation": "電話（でんわ）：電話"
+    },
+    {
+      "q": "「公園」的讀音是？",
+      "options": [
+        "せんせい",
+        "こうえん",
+        "おんがく",
+        "いう"
+      ],
+      "answer": 1,
+      "explanation": "公園（こうえん）：公園"
+    },
+    {
+      "q": "「はな」的中文意思是？",
+      "options": [
+        "花",
+        "拍攝",
+        "音樂",
+        "老師"
+      ],
+      "answer": 0,
+      "explanation": "花（はな）：花"
+    },
+    {
+      "q": "「静か」的讀音是？",
+      "options": [
+        "さわる",
+        "しずか",
+        "ひらく",
+        "とる"
+      ],
+      "answer": 1,
+      "explanation": "静か（しずか）：安靜"
+    },
+    {
+      "q": "「みず」的中文意思是？",
+      "options": [
+        "水",
+        "場所",
+        "安靜",
+        "觸碰"
+      ],
+      "answer": 0,
+      "explanation": "水（みず）：水"
+    },
+    {
+      "q": "「実験」的讀音是？",
+      "options": [
+        "とる",
+        "じっけん",
+        "なまえ",
+        "おんがく"
+      ],
+      "answer": 1,
+      "explanation": "実験（じっけん）：實驗"
+    },
+    {
+      "q": "「てぶくろ」的中文意思是？",
+      "options": [
+        "安靜",
+        "拿取",
+        "公園",
+        "手套"
+      ],
+      "answer": 3,
+      "explanation": "手袋（てぶくろ）：手套"
+    }
+  ],
+  "series": {
+    "title": "核心單字回想",
+    "words": [
+      {
+        "id": "w1",
+        "jp": "先生",
+        "reading": "せんせい",
+        "pos": "名",
+        "meaning": "老師"
+      },
+      {
+        "id": "w2",
+        "jp": "開く",
+        "reading": "ひらく",
+        "pos": "動",
+        "meaning": "打開"
+      },
+      {
+        "id": "w3",
+        "jp": "言う",
+        "reading": "いう",
+        "pos": "動",
+        "meaning": "說"
+      },
+      {
+        "id": "w4",
+        "jp": "名前",
+        "reading": "なまえ",
+        "pos": "名",
+        "meaning": "名字"
+      },
+      {
+        "id": "w5",
+        "jp": "電車",
+        "reading": "でんしゃ",
+        "pos": "名",
+        "meaning": "電車"
+      },
+      {
+        "id": "w6",
+        "jp": "電話",
+        "reading": "でんわ",
+        "pos": "名",
+        "meaning": "電話"
+      },
+      {
+        "id": "w7",
+        "jp": "音楽",
+        "reading": "おんがく",
+        "pos": "名",
+        "meaning": "音樂"
+      },
+      {
+        "id": "w8",
+        "jp": "聞く",
+        "reading": "きく",
+        "pos": "動",
+        "meaning": "聽"
+      },
+      {
+        "id": "w9",
+        "jp": "公園",
+        "reading": "こうえん",
+        "pos": "名",
+        "meaning": "公園"
+      },
+      {
+        "id": "w10",
+        "jp": "花",
+        "reading": "はな",
+        "pos": "名",
+        "meaning": "花"
+      },
+      {
+        "id": "w11",
+        "jp": "取る",
+        "reading": "とる",
+        "pos": "動",
+        "meaning": "拿取"
+      },
+      {
+        "id": "w12",
+        "jp": "撮る",
+        "reading": "とる",
+        "pos": "動",
+        "meaning": "拍攝"
+      },
+      {
+        "id": "w13",
+        "jp": "静か",
+        "reading": "しずか",
+        "pos": "形動",
+        "meaning": "安靜"
+      },
+      {
+        "id": "w14",
+        "jp": "水",
+        "reading": "みず",
+        "pos": "名",
+        "meaning": "水"
+      },
+      {
+        "id": "w15",
+        "jp": "場所",
+        "reading": "ばしょ",
+        "pos": "名",
+        "meaning": "場所"
+      },
+      {
+        "id": "w16",
+        "jp": "飲む",
+        "reading": "のむ",
+        "pos": "動",
+        "meaning": "喝"
+      },
+      {
+        "id": "w17",
+        "jp": "実験",
+        "reading": "じっけん",
+        "pos": "名",
+        "meaning": "實驗"
+      },
+      {
+        "id": "w18",
+        "jp": "手袋",
+        "reading": "てぶくろ",
+        "pos": "名",
+        "meaning": "手套"
+      },
+      {
+        "id": "w19",
+        "jp": "機械",
+        "reading": "きかい",
+        "pos": "名",
+        "meaning": "機器"
+      },
+      {
+        "id": "w20",
+        "jp": "触る",
+        "reading": "さわる",
+        "pos": "動",
+        "meaning": "觸碰"
+      }
+    ]
+  }
+}

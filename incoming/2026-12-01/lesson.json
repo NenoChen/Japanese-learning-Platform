@@ -1,0 +1,590 @@
+{
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "day": 19,
+  "title": "過去式、否定式、て形",
+  "level": "N5",
+  "articles": [
+    {
+      "title": "昨日の朝",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>早<rt>はや</rt></ruby>く<ruby>起<rt>お</rt></ruby>きました。<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+          "zh": "昨天早起，吃了早餐後去學校。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "買い物",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "スーパーへ<ruby>行<rt>い</rt></ruby>きました。<ruby>野菜<rt>やさい</rt></ruby>と<ruby>肉<rt>にく</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。<ruby>魚<rt>さかな</rt></ruby>は<ruby>買<rt>か</rt></ruby>いませんでした。",
+          "zh": "去了超市，買了蔬菜和肉，沒有買魚。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "雨の日",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。<ruby>公園<rt>こうえん</rt></ruby>へは<ruby>行<rt>い</rt></ruby>きませんでした。<ruby>家<rt>いえ</rt></ruby>でテレビを<ruby>見<rt>み</rt></ruby>ました。",
+          "zh": "下雨了，沒有去公園，在家看了電視。"
+        }
+      ],
+      "note": "情境模擬・非真實新聞"
+    },
+    {
+      "title": "大学の授業",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。<ruby>授業<rt>じゅぎょう</rt></ruby>のあと、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>会<rt>あ</rt></ruby>いました。",
+          "zh": "在大學上課，課後見了朋友。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "実験の記録",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>研究室<rt>けんきゅうしつ</rt></ruby>で<ruby>実験<rt>じっけん</rt></ruby>をしました。<ruby>結果<rt>けっか</rt></ruby>をノートに<ruby>書<rt>か</rt></ruby>いて、<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。",
+          "zh": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "jp": "昨日",
+      "reading": "きのう",
+      "pos": "名",
+      "meaning": "昨天"
+    },
+    {
+      "id": "w2",
+      "jp": "早く",
+      "reading": "はやく",
+      "pos": "副",
+      "meaning": "早"
+    },
+    {
+      "id": "w3",
+      "jp": "起きる",
+      "reading": "おきる",
+      "pos": "動",
+      "meaning": "起床"
+    },
+    {
+      "id": "w4",
+      "jp": "学校",
+      "reading": "がっこう",
+      "pos": "名",
+      "meaning": "學校"
+    },
+    {
+      "id": "w5",
+      "jp": "野菜",
+      "reading": "やさい",
+      "pos": "名",
+      "meaning": "蔬菜"
+    },
+    {
+      "id": "w6",
+      "jp": "肉",
+      "reading": "にく",
+      "pos": "名",
+      "meaning": "肉"
+    },
+    {
+      "id": "w7",
+      "jp": "魚",
+      "reading": "さかな",
+      "pos": "名",
+      "meaning": "魚"
+    },
+    {
+      "id": "w8",
+      "jp": "買う",
+      "reading": "かう",
+      "pos": "動",
+      "meaning": "買"
+    },
+    {
+      "id": "w9",
+      "jp": "雨",
+      "reading": "あめ",
+      "pos": "名",
+      "meaning": "雨"
+    },
+    {
+      "id": "w10",
+      "jp": "降る",
+      "reading": "ふる",
+      "pos": "動",
+      "meaning": "下雨"
+    },
+    {
+      "id": "w11",
+      "jp": "公園",
+      "reading": "こうえん",
+      "pos": "名",
+      "meaning": "公園"
+    },
+    {
+      "id": "w12",
+      "jp": "見る",
+      "reading": "みる",
+      "pos": "動",
+      "meaning": "看"
+    },
+    {
+      "id": "w13",
+      "jp": "大学",
+      "reading": "だいがく",
+      "pos": "名",
+      "meaning": "大學"
+    },
+    {
+      "id": "w14",
+      "jp": "授業",
+      "reading": "じゅぎょう",
+      "pos": "名",
+      "meaning": "課程"
+    },
+    {
+      "id": "w15",
+      "jp": "受ける",
+      "reading": "うける",
+      "pos": "動",
+      "meaning": "接受"
+    },
+    {
+      "id": "w16",
+      "jp": "会う",
+      "reading": "あう",
+      "pos": "動",
+      "meaning": "見面"
+    },
+    {
+      "id": "w17",
+      "jp": "実験",
+      "reading": "じっけん",
+      "pos": "名",
+      "meaning": "實驗"
+    },
+    {
+      "id": "w18",
+      "jp": "結果",
+      "reading": "けっか",
+      "pos": "名",
+      "meaning": "結果"
+    },
+    {
+      "id": "w19",
+      "jp": "書く",
+      "reading": "かく",
+      "pos": "動",
+      "meaning": "寫"
+    },
+    {
+      "id": "w20",
+      "jp": "撮る",
+      "reading": "とる",
+      "pos": "動",
+      "meaning": "拍攝"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "ました",
+      "meaning": "禮貌過去肯定。",
+      "example": ""
+    },
+    {
+      "pattern": "ませんでした",
+      "meaning": "禮貌過去否定。",
+      "example": ""
+    },
+    {
+      "pattern": "て形",
+      "meaning": "連接先後動作。",
+      "example": ""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "文章 1：何時起床？",
+      "options": [
+        "學校",
+        "很早",
+        "魚",
+        "蔬菜和肉"
+      ],
+      "answer": 1,
+      "explanation": "昨天早起，吃了早餐後去學校。"
+    },
+    {
+      "q": "文章 1：去了哪裡？",
+      "options": [
+        "很早",
+        "魚",
+        "學校",
+        "蔬菜和肉"
+      ],
+      "answer": 2,
+      "explanation": "昨天早起，吃了早餐後去學校。"
+    },
+    {
+      "q": "文章 2：買了什麼？",
+      "options": [
+        "很早",
+        "魚",
+        "蔬菜和肉",
+        "學校"
+      ],
+      "answer": 2,
+      "explanation": "去了超市，買了蔬菜和肉，沒有買魚。"
+    },
+    {
+      "q": "文章 2：沒買什麼？",
+      "options": [
+        "魚",
+        "蔬菜和肉",
+        "學校",
+        "很早"
+      ],
+      "answer": 0,
+      "explanation": "去了超市，買了蔬菜和肉，沒有買魚。"
+    },
+    {
+      "q": "文章 3：沒去哪裡？",
+      "options": [
+        "蔬菜和肉",
+        "很早",
+        "公園",
+        "學校"
+      ],
+      "answer": 2,
+      "explanation": "下雨了，沒有去公園，在家看了電視。"
+    },
+    {
+      "q": "文章 3：在家做什麼？",
+      "options": [
+        "學校",
+        "看電視",
+        "很早",
+        "蔬菜和肉"
+      ],
+      "answer": 1,
+      "explanation": "下雨了，沒有去公園，在家看了電視。"
+    },
+    {
+      "q": "文章 4：做了什麼？",
+      "options": [
+        "很早",
+        "上課",
+        "蔬菜和肉",
+        "學校"
+      ],
+      "answer": 1,
+      "explanation": "在大學上課，課後見了朋友。"
+    },
+    {
+      "q": "文章 4：見了誰？",
+      "options": [
+        "很早",
+        "朋友",
+        "學校",
+        "蔬菜和肉"
+      ],
+      "answer": 1,
+      "explanation": "在大學上課，課後見了朋友。"
+    },
+    {
+      "q": "文章 5：結果寫在哪？",
+      "options": [
+        "學校",
+        "很早",
+        "蔬菜和肉",
+        "筆記本"
+      ],
+      "answer": 3,
+      "explanation": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+    },
+    {
+      "q": "文章 5：還做了什麼？",
+      "options": [
+        "學校",
+        "很早",
+        "蔬菜和肉",
+        "拍照"
+      ],
+      "answer": 3,
+      "explanation": "在研究室做了實驗，把結果寫在筆記本並拍了照片。"
+    },
+    {
+      "q": "「昨日」的讀音是？",
+      "options": [
+        "きのう",
+        "さかな",
+        "じゅぎょう",
+        "じっけん"
+      ],
+      "answer": 0,
+      "explanation": "昨日（きのう）：昨天"
+    },
+    {
+      "q": "「はやく」的中文意思是？",
+      "options": [
+        "早",
+        "實驗",
+        "下雨",
+        "魚"
+      ],
+      "answer": 0,
+      "explanation": "早く（はやく）：早"
+    },
+    {
+      "q": "「野菜」的讀音是？",
+      "options": [
+        "やさい",
+        "こうえん",
+        "がっこう",
+        "はやく"
+      ],
+      "answer": 0,
+      "explanation": "野菜（やさい）：蔬菜"
+    },
+    {
+      "q": "「にく」的中文意思是？",
+      "options": [
+        "公園",
+        "肉",
+        "接受",
+        "蔬菜"
+      ],
+      "answer": 1,
+      "explanation": "肉（にく）：肉"
+    },
+    {
+      "q": "「雨」的讀音是？",
+      "options": [
+        "あめ",
+        "とる",
+        "じっけん",
+        "かく"
+      ],
+      "answer": 0,
+      "explanation": "雨（あめ）：雨"
+    },
+    {
+      "q": "「ふる」的中文意思是？",
+      "options": [
+        "大學",
+        "公園",
+        "昨天",
+        "下雨"
+      ],
+      "answer": 3,
+      "explanation": "降る（ふる）：下雨"
+    },
+    {
+      "q": "「大学」的讀音是？",
+      "options": [
+        "だいがく",
+        "じっけん",
+        "がっこう",
+        "かう"
+      ],
+      "answer": 0,
+      "explanation": "大学（だいがく）：大學"
+    },
+    {
+      "q": "「じゅぎょう」的中文意思是？",
+      "options": [
+        "肉",
+        "課程",
+        "實驗",
+        "見面"
+      ],
+      "answer": 1,
+      "explanation": "授業（じゅぎょう）：課程"
+    },
+    {
+      "q": "「実験」的讀音是？",
+      "options": [
+        "みる",
+        "とる",
+        "じっけん",
+        "かく"
+      ],
+      "answer": 2,
+      "explanation": "実験（じっけん）：實驗"
+    },
+    {
+      "q": "「けっか」的中文意思是？",
+      "options": [
+        "雨",
+        "看",
+        "結果",
+        "肉"
+      ],
+      "answer": 2,
+      "explanation": "結果（けっか）：結果"
+    }
+  ],
+  "series": {
+    "title": "核心單字回想",
+    "words": [
+      {
+        "id": "w1",
+        "jp": "昨日",
+        "reading": "きのう",
+        "pos": "名",
+        "meaning": "昨天"
+      },
+      {
+        "id": "w2",
+        "jp": "早く",
+        "reading": "はやく",
+        "pos": "副",
+        "meaning": "早"
+      },
+      {
+        "id": "w3",
+        "jp": "起きる",
+        "reading": "おきる",
+        "pos": "動",
+        "meaning": "起床"
+      },
+      {
+        "id": "w4",
+        "jp": "学校",
+        "reading": "がっこう",
+        "pos": "名",
+        "meaning": "學校"
+      },
+      {
+        "id": "w5",
+        "jp": "野菜",
+        "reading": "やさい",
+        "pos": "名",
+        "meaning": "蔬菜"
+      },
+      {
+        "id": "w6",
+        "jp": "肉",
+        "reading": "にく",
+        "pos": "名",
+        "meaning": "肉"
+      },
+      {
+        "id": "w7",
+        "jp": "魚",
+        "reading": "さかな",
+        "pos": "名",
+        "meaning": "魚"
+      },
+      {
+        "id": "w8",
+        "jp": "買う",
+        "reading": "かう",
+        "pos": "動",
+        "meaning": "買"
+      },
+      {
+        "id": "w9",
+        "jp": "雨",
+        "reading": "あめ",
+        "pos": "名",
+        "meaning": "雨"
+      },
+      {
+        "id": "w10",
+        "jp": "降る",
+        "reading": "ふる",
+        "pos": "動",
+        "meaning": "下雨"
+      },
+      {
+        "id": "w11",
+        "jp": "公園",
+        "reading": "こうえん",
+        "pos": "名",
+        "meaning": "公園"
+      },
+      {
+        "id": "w12",
+        "jp": "見る",
+        "reading": "みる",
+        "pos": "動",
+        "meaning": "看"
+      },
+      {
+        "id": "w13",
+        "jp": "大学",
+        "reading": "だいがく",
+        "pos": "名",
+        "meaning": "大學"
+      },
+      {
+        "id": "w14",
+        "jp": "授業",
+        "reading": "じゅぎょう",
+        "pos": "名",
+        "meaning": "課程"
+      },
+      {
+        "id": "w15",
+        "jp": "受ける",
+        "reading": "うける",
+        "pos": "動",
+        "meaning": "接受"
+      },
+      {
+        "id": "w16",
+        "jp": "会う",
+        "reading": "あう",
+        "pos": "動",
+        "meaning": "見面"
+      },
+      {
+        "id": "w17",
+        "jp": "実験",
+        "reading": "じっけん",
+        "pos": "名",
+        "meaning": "實驗"
+      },
+      {
+        "id": "w18",
+        "jp": "結果",
+        "reading": "けっか",
+        "pos": "名",
+        "meaning": "結果"
+      },
+      {
+        "id": "w19",
+        "jp": "書く",
+        "reading": "かく",
+        "pos": "動",
+        "meaning": "寫"
+      },
+      {
+        "id": "w20",
+        "jp": "撮る",
+        "reading": "とる",
+        "pos": "動",
+        "meaning": "拍攝"
+      }
+    ]
+  }
+}

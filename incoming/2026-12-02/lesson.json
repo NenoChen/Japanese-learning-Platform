@@ -1,0 +1,590 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "day": 20,
+  "title": "形容詞與比較",
+  "level": "N5",
+  "articles": [
+    {
+      "title": "冬の服",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "この<ruby>服<rt>ふく</rt></ruby>は<ruby>暖<rt>あたた</rt></ruby>かいです。あの<ruby>服<rt>ふく</rt></ruby>より<ruby>安<rt>やす</rt></ruby>いです。<ruby>今日<rt>きょう</rt></ruby>はこれを<ruby>着<rt>き</rt></ruby>ます。",
+          "zh": "這件衣服很暖，比那件便宜，今天穿這件。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "喫茶店",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "この<ruby>喫茶店<rt>きっさてん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かです。コーヒーはおいしいです。<ruby>席<rt>せき</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>いです。",
+          "zh": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "冬の天気",
+      "category": "必讀",
+      "sentences": [
+        {
+          "html": "<ruby>北<rt>きた</rt></ruby>の<ruby>町<rt>まち</rt></ruby>は<ruby>南<rt>みなみ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>より<ruby>寒<rt>さむ</rt></ruby>いです。<ruby>雪<rt>ゆき</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いです。",
+          "zh": "北方城鎮比南方冷，雪也多。"
+        }
+      ],
+      "note": "情境模擬・非真實新聞"
+    },
+    {
+      "title": "大学の図書館",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいです。<ruby>古<rt>ふる</rt></ruby>い<ruby>本<rt>ほん</rt></ruby>もあります。ここは<ruby>便利<rt>べんり</rt></ruby>です。",
+          "zh": "大學圖書館很大，也有舊書，這裡很方便。"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "二つの試料",
+      "category": "延伸",
+      "sentences": [
+        {
+          "html": "この<ruby>試料<rt>しりょう</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さいです。あの<ruby>試料<rt>しりょう</rt></ruby>は<ruby>厚<rt>あつ</rt></ruby>いです。<ruby>色<rt>いろ</rt></ruby>も<ruby>違<rt>ちが</rt></ruby>います。",
+          "zh": "這個樣品很小，那個樣品很厚，顏色也不同。"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "words": [
+    {
+      "id": "w1",
+      "jp": "服",
+      "reading": "ふく",
+      "pos": "名",
+      "meaning": "衣服"
+    },
+    {
+      "id": "w2",
+      "jp": "暖かい",
+      "reading": "あたたかい",
+      "pos": "形",
+      "meaning": "溫暖"
+    },
+    {
+      "id": "w3",
+      "jp": "安い",
+      "reading": "やすい",
+      "pos": "形",
+      "meaning": "便宜"
+    },
+    {
+      "id": "w4",
+      "jp": "着る",
+      "reading": "きる",
+      "pos": "動",
+      "meaning": "穿"
+    },
+    {
+      "id": "w5",
+      "jp": "喫茶店",
+      "reading": "きっさてん",
+      "pos": "名",
+      "meaning": "咖啡店"
+    },
+    {
+      "id": "w6",
+      "jp": "静か",
+      "reading": "しずか",
+      "pos": "形動",
+      "meaning": "安靜"
+    },
+    {
+      "id": "w7",
+      "jp": "席",
+      "reading": "せき",
+      "pos": "名",
+      "meaning": "座位"
+    },
+    {
+      "id": "w8",
+      "jp": "広い",
+      "reading": "ひろい",
+      "pos": "形",
+      "meaning": "寬敞"
+    },
+    {
+      "id": "w9",
+      "jp": "北",
+      "reading": "きた",
+      "pos": "名",
+      "meaning": "北"
+    },
+    {
+      "id": "w10",
+      "jp": "南",
+      "reading": "みなみ",
+      "pos": "名",
+      "meaning": "南"
+    },
+    {
+      "id": "w11",
+      "jp": "雪",
+      "reading": "ゆき",
+      "pos": "名",
+      "meaning": "雪"
+    },
+    {
+      "id": "w12",
+      "jp": "多い",
+      "reading": "おおい",
+      "pos": "形",
+      "meaning": "多"
+    },
+    {
+      "id": "w13",
+      "jp": "図書館",
+      "reading": "としょかん",
+      "pos": "名",
+      "meaning": "圖書館"
+    },
+    {
+      "id": "w14",
+      "jp": "大きい",
+      "reading": "おおきい",
+      "pos": "形",
+      "meaning": "大"
+    },
+    {
+      "id": "w15",
+      "jp": "古い",
+      "reading": "ふるい",
+      "pos": "形",
+      "meaning": "舊"
+    },
+    {
+      "id": "w16",
+      "jp": "便利",
+      "reading": "べんり",
+      "pos": "形動",
+      "meaning": "方便"
+    },
+    {
+      "id": "w17",
+      "jp": "試料",
+      "reading": "しりょう",
+      "pos": "名",
+      "meaning": "樣品"
+    },
+    {
+      "id": "w18",
+      "jp": "小さい",
+      "reading": "ちいさい",
+      "pos": "形",
+      "meaning": "小"
+    },
+    {
+      "id": "w19",
+      "jp": "厚い",
+      "reading": "あつい",
+      "pos": "形",
+      "meaning": "厚"
+    },
+    {
+      "id": "w20",
+      "jp": "違う",
+      "reading": "ちがう",
+      "pos": "動",
+      "meaning": "不同"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "い形容詞",
+      "meaning": "寒いです；否定為寒くないです。",
+      "example": ""
+    },
+    {
+      "pattern": "な形容詞",
+      "meaning": "静かな部屋；否定為静かではありません。",
+      "example": ""
+    },
+    {
+      "pattern": "より",
+      "meaning": "比較基準，AはBより～です。",
+      "example": ""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "文章 1：哪件較便宜？",
+      "options": [
+        "北方",
+        "是",
+        "這件",
+        "寬敞"
+      ],
+      "answer": 2,
+      "explanation": "這件衣服很暖，比那件便宜，今天穿這件。"
+    },
+    {
+      "q": "文章 1：今天穿哪件？",
+      "options": [
+        "這件",
+        "北方",
+        "是",
+        "寬敞"
+      ],
+      "answer": 0,
+      "explanation": "這件衣服很暖，比那件便宜，今天穿這件。"
+    },
+    {
+      "q": "文章 2：店裡安靜嗎？",
+      "options": [
+        "這件",
+        "北方",
+        "是",
+        "寬敞"
+      ],
+      "answer": 2,
+      "explanation": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+    },
+    {
+      "q": "文章 2：座位如何？",
+      "options": [
+        "北方",
+        "這件",
+        "寬敞",
+        "是"
+      ],
+      "answer": 2,
+      "explanation": "這間咖啡店很安靜，咖啡好喝，座位也寬敞。"
+    },
+    {
+      "q": "文章 3：哪裡較冷？",
+      "options": [
+        "北方",
+        "這件",
+        "是",
+        "寬敞"
+      ],
+      "answer": 0,
+      "explanation": "北方城鎮比南方冷，雪也多。"
+    },
+    {
+      "q": "文章 3：什麼較多？",
+      "options": [
+        "雪",
+        "這件",
+        "是",
+        "寬敞"
+      ],
+      "answer": 0,
+      "explanation": "北方城鎮比南方冷，雪也多。"
+    },
+    {
+      "q": "文章 4：圖書館大小？",
+      "options": [
+        "寬敞",
+        "大",
+        "是",
+        "這件"
+      ],
+      "answer": 1,
+      "explanation": "大學圖書館很大，也有舊書，這裡很方便。"
+    },
+    {
+      "q": "文章 4：有舊書嗎？",
+      "options": [
+        "寬敞",
+        "這件",
+        "有",
+        "是"
+      ],
+      "answer": 2,
+      "explanation": "大學圖書館很大，也有舊書，這裡很方便。"
+    },
+    {
+      "q": "文章 5：哪個小？",
+      "options": [
+        "寬敞",
+        "是",
+        "這件",
+        "這個"
+      ],
+      "answer": 3,
+      "explanation": "這個樣品很小，那個樣品很厚，顏色也不同。"
+    },
+    {
+      "q": "文章 5：什麼也不同？",
+      "options": [
+        "這件",
+        "是",
+        "顏色",
+        "寬敞"
+      ],
+      "answer": 2,
+      "explanation": "這個樣品很小，那個樣品很厚，顏色也不同。"
+    },
+    {
+      "q": "「服」的讀音是？",
+      "options": [
+        "べんり",
+        "おおい",
+        "ふく",
+        "おおきい"
+      ],
+      "answer": 2,
+      "explanation": "服（ふく）：衣服"
+    },
+    {
+      "q": "「あたたかい」的中文意思是？",
+      "options": [
+        "座位",
+        "方便",
+        "溫暖",
+        "圖書館"
+      ],
+      "answer": 2,
+      "explanation": "暖かい（あたたかい）：溫暖"
+    },
+    {
+      "q": "「喫茶店」的讀音是？",
+      "options": [
+        "きる",
+        "ちがう",
+        "きた",
+        "きっさてん"
+      ],
+      "answer": 3,
+      "explanation": "喫茶店（きっさてん）：咖啡店"
+    },
+    {
+      "q": "「しずか」的中文意思是？",
+      "options": [
+        "寬敞",
+        "安靜",
+        "咖啡店",
+        "南"
+      ],
+      "answer": 1,
+      "explanation": "静か（しずか）：安靜"
+    },
+    {
+      "q": "「北」的讀音是？",
+      "options": [
+        "せき",
+        "しりょう",
+        "きた",
+        "あつい"
+      ],
+      "answer": 2,
+      "explanation": "北（きた）：北"
+    },
+    {
+      "q": "「みなみ」的中文意思是？",
+      "options": [
+        "衣服",
+        "南",
+        "穿",
+        "雪"
+      ],
+      "answer": 1,
+      "explanation": "南（みなみ）：南"
+    },
+    {
+      "q": "「図書館」的讀音是？",
+      "options": [
+        "おおい",
+        "きっさてん",
+        "としょかん",
+        "きた"
+      ],
+      "answer": 2,
+      "explanation": "図書館（としょかん）：圖書館"
+    },
+    {
+      "q": "「おおきい」的中文意思是？",
+      "options": [
+        "大",
+        "座位",
+        "圖書館",
+        "舊"
+      ],
+      "answer": 0,
+      "explanation": "大きい（おおきい）：大"
+    },
+    {
+      "q": "「試料」的讀音是？",
+      "options": [
+        "ちいさい",
+        "やすい",
+        "ひろい",
+        "しりょう"
+      ],
+      "answer": 3,
+      "explanation": "試料（しりょう）：樣品"
+    },
+    {
+      "q": "「ちいさい」的中文意思是？",
+      "options": [
+        "穿",
+        "不同",
+        "衣服",
+        "小"
+      ],
+      "answer": 3,
+      "explanation": "小さい（ちいさい）：小"
+    }
+  ],
+  "series": {
+    "title": "核心單字回想",
+    "words": [
+      {
+        "id": "w1",
+        "jp": "服",
+        "reading": "ふく",
+        "pos": "名",
+        "meaning": "衣服"
+      },
+      {
+        "id": "w2",
+        "jp": "暖かい",
+        "reading": "あたたかい",
+        "pos": "形",
+        "meaning": "溫暖"
+      },
+      {
+        "id": "w3",
+        "jp": "安い",
+        "reading": "やすい",
+        "pos": "形",
+        "meaning": "便宜"
+      },
+      {
+        "id": "w4",
+        "jp": "着る",
+        "reading": "きる",
+        "pos": "動",
+        "meaning": "穿"
+      },
+      {
+        "id": "w5",
+        "jp": "喫茶店",
+        "reading": "きっさてん",
+        "pos": "名",
+        "meaning": "咖啡店"
+      },
+      {
+        "id": "w6",
+        "jp": "静か",
+        "reading": "しずか",
+        "pos": "形動",
+        "meaning": "安靜"
+      },
+      {
+        "id": "w7",
+        "jp": "席",
+        "reading": "せき",
+        "pos": "名",
+        "meaning": "座位"
+      },
+      {
+        "id": "w8",
+        "jp": "広い",
+        "reading": "ひろい",
+        "pos": "形",
+        "meaning": "寬敞"
+      },
+      {
+        "id": "w9",
+        "jp": "北",
+        "reading": "きた",
+        "pos": "名",
+        "meaning": "北"
+      },
+      {
+        "id": "w10",
+        "jp": "南",
+        "reading": "みなみ",
+        "pos": "名",
+        "meaning": "南"
+      },
+      {
+        "id": "w11",
+        "jp": "雪",
+        "reading": "ゆき",
+        "pos": "名",
+        "meaning": "雪"
+      },
+      {
+        "id": "w12",
+        "jp": "多い",
+        "reading": "おおい",
+        "pos": "形",
+        "meaning": "多"
+      },
+      {
+        "id": "w13",
+        "jp": "図書館",
+        "reading": "としょかん",
+        "pos": "名",
+        "meaning": "圖書館"
+      },
+      {
+        "id": "w14",
+        "jp": "大きい",
+        "reading": "おおきい",
+        "pos": "形",
+        "meaning": "大"
+      },
+      {
+        "id": "w15",
+        "jp": "古い",
+        "reading": "ふるい",
+        "pos": "形",
+        "meaning": "舊"
+      },
+      {
+        "id": "w16",
+        "jp": "便利",
+        "reading": "べんり",
+        "pos": "形動",
+        "meaning": "方便"
+      },
+      {
+        "id": "w17",
+        "jp": "試料",
+        "reading": "しりょう",
+        "pos": "名",
+        "meaning": "樣品"
+      },
+      {
+        "id": "w18",
+        "jp": "小さい",
+        "reading": "ちいさい",
+        "pos": "形",
+        "meaning": "小"
+      },
+      {
+        "id": "w19",
+        "jp": "厚い",
+        "reading": "あつい",
+        "pos": "形",
+        "meaning": "厚"
+      },
+      {
+        "id": "w20",
+        "jp": "違う",
+        "reading": "ちがう",
+        "pos": "動",
+        "meaning": "不同"
+      }
+    ]
+  }
+}
